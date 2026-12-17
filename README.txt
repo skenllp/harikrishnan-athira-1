@@ -14,9 +14,9 @@ DEPLOY ON VERCEL (no build step)
 
 BEFORE SHARING THE LINK
   1. Add the videos to assets/video/ (lotus-reveal, haldi, mehendi, wedding, reception .mp4).
-  2. Link-preview domain: index.html uses https://harikrishnan-athira.vercel.app/ in the
+  2. Link-preview domain: index.html uses https://harikrishnan-athira-1.vercel.app/ in the
      canonical / og:url / og:image / twitter tags. If your Vercel address is different,
-     search index.html for "harikrishnan-athira.vercel.app" and replace it (7 places).
+     search index.html for "harikrishnan-athira-1.vercel.app" and replace it (7 places).
   3. RSVP: follow the steps in google-apps-script.gs, then paste the /exec URL into
      RSVP_SHEET_ENDPOINT in index.html. Until then the form shows its thank-you message
      but sends nothing.
