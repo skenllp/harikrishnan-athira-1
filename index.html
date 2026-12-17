@@ -1,0 +1,1821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Harikrishnan R. &amp; Athira Gireesh — A Sacred Beginning</title>
+<meta name="description" content="Join us as Harikrishnan R. and Athira Gireesh begin their forever. Wedding on 29 January 2027 at Sunstar Convention Center, Pala.">
+
+<!-- Open Graph / Facebook / WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://harikrishnan-athira.vercel.app/">
+<meta property="og:title" content="Harikrishnan R. & Athira Gireesh — A Sacred Beginning">
+<meta property="og:description" content="Join us as Harikrishnan R. and Athira Gireesh begin their forever. Wedding on 29 January 2027 at Sunstar Convention Center, Pala.">
+<meta property="og:image" content="https://harikrishnan-athira.vercel.app/assets/images/og-image.jpg">
+<meta property="og:image:secure_url" content="https://harikrishnan-athira.vercel.app/assets/images/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Harikrishnan R. and Athira Gireesh Wedding Invitation">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://harikrishnan-athira.vercel.app/">
+<meta property="twitter:title" content="Harikrishnan R. & Athira Gireesh — A Sacred Beginning">
+<meta property="twitter:description" content="Join us as Harikrishnan R. and Athira Gireesh begin their forever. Wedding on 29 January 2027 at Sunstar Convention Center, Pala.">
+<meta property="twitter:image" content="https://harikrishnan-athira.vercel.app/assets/images/og-image.jpg">
+<meta property="twitter:image:alt" content="Harikrishnan R. and Athira Gireesh Wedding Invitation">
+
+<link rel="canonical" href="https://harikrishnan-athira.vercel.app/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;500;600;700&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+<!-- Preload hero image for faster initial render -->
+<link rel="preload" as="image" href="assets/images/02_Hero_Landscape.jpg">
+<style>
+:root{
+  --ivory:#f5efe2;
+  --champagne:#d9b877;
+  --gold:#c9a24a;
+  --deep-gold:#a97e2f;
+  --bronze:#7a5230;
+  --cream:#efe6d2;
+  --brown:#3a2a1c;
+  --sunset:#c9713f;
+  --ink:#241a12;
+  --glass: rgba(245,239,226,0.08);
+  --glass-brd: rgba(217,184,119,0.35);
+  --serif: 'Cormorant Garamond', serif;
+  --display: 'Cinzel', serif;
+  --script: 'Tangerine', cursive;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;height:100%;}
+body{
+  font-family:var(--serif);
+  background:var(--ink);
+  color:var(--ivory);
+  overflow-x:hidden;
+  cursor:none;
+  min-height:100vh;
+  min-height:-webkit-fill-available;
+}
+html{height:-webkit-fill-available;}
+body.no-cursor-fx{cursor:auto;}
+::selection{background:var(--gold);color:var(--ink);}
+
+/* ---------- custom cursor ---------- */
+#cursor-dot{
+  position:fixed;width:8px;height:8px;border-radius:50%;
+  background:var(--champagne);pointer-events:none;z-index:9999;
+  transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;
+  box-shadow:0 0 12px 3px rgba(217,184,119,0.7);
+  mix-blend-mode:screen;
+}
+@media(hover:none){ #cursor-dot{display:none;} body{cursor:auto;} }
+
+/* ---------- particle canvas ---------- */
+#particles{position:fixed;inset:0;pointer-events:none;z-index:5;}
+
+/* ---------- section base ---------- */
+.section{
+  position:relative;
+  min-height:100vh;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  padding:8vh 6vw;
+}
+.bg-layer{
+  position:absolute;inset:0;
+  background-size:cover;background-position:center;
+  transform:scale(1.12);
+  will-change:transform;
+  z-index:0;
+}
+.bg-fade{
+  position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg, rgba(20,14,8,0.55) 0%, rgba(20,14,8,0.35) 35%, rgba(20,14,8,0.65) 100%);
+}
+.bg-fade.dark{background:linear-gradient(180deg, rgba(10,7,4,0.75) 0%, rgba(10,7,4,0.55) 40%, rgba(10,7,4,0.85) 100%);}
+.bg-fade.light{background:linear-gradient(180deg, rgba(245,239,226,0.55) 0%, rgba(238,228,204,0.72) 55%, rgba(245,239,226,0.88) 100%);}
+.content{position:relative;z-index:2;max-width:900px;width:100%;text-align:center;}
+
+/* ---------- typography ---------- */
+.eyebrow{
+  font-family:var(--display);font-size:clamp(.8rem,1vw,.95rem);letter-spacing:.38em;
+  color:var(--champagne);text-transform:uppercase;margin-bottom:1.4rem;
+  opacity:.9;
+}
+h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:.03em;line-height:1.15;}
+.display-xl{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:600;}
+.display-lg{font-size:clamp(2rem,4.5vw,3.4rem);}
+.display-md{font-size:clamp(1.6rem,3vw,2.2rem);}
+.script{font-family:var(--script);color:var(--champagne);font-weight:700;}
+.script-lg{font-size:clamp(3.2rem,7.5vw,6rem);line-height:1.1;}
+p{font-size:clamp(1.05rem,1.5vw,1.25rem);font-weight:400;line-height:1.7;color:rgba(245,239,226,.92);}
+.lede{font-size:clamp(1.15rem,1.9vw,1.4rem);font-style:italic;font-weight:400;color:var(--cream);line-height:1.65;}
+.divider{
+  display:flex;align-items:center;justify-content:center;gap:.8rem;
+  margin:1.6rem auto;color:var(--gold);
+}
+.divider::before,.divider::after{content:'';width:44px;height:1px;background:linear-gradient(90deg,transparent,var(--gold));}
+.divider::after{background:linear-gradient(90deg,var(--gold),transparent);}
+.divider svg{width:16px;height:16px;flex-shrink:0;}
+
+/* ---------- reveal animation ---------- */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1.1s cubic-bezier(.16,.8,.24,1), transform 1.1s cubic-bezier(.16,.8,.24,1);}
+.reveal.in{opacity:1;transform:translateY(0);}
+.reveal-delay-1{transition-delay:.15s;}
+.reveal-delay-2{transition-delay:.3s;}
+.reveal-delay-3{transition-delay:.45s;}
+.reveal-delay-4{transition-delay:.6s;}
+.reveal-delay-5{transition-delay:.8s;}
+.reveal-delay-6{transition-delay:1.05s;}
+.reveal.fade-only{transform:none;}
+
+/* ---------- buttons ---------- */
+.btn{
+  position:relative;display:inline-flex;align-items:center;gap:.6rem;
+  font-family:var(--display);font-size:clamp(.72rem,.85vw,.82rem);letter-spacing:.26em;text-transform:uppercase;
+  color:var(--ivory);background:transparent;border:1px solid var(--glass-brd);
+  padding:clamp(.95rem,1.2vw,1.1rem) clamp(2rem,2.8vw,2.6rem);border-radius:2px;cursor:pointer;overflow:hidden;
+  transition:letter-spacing .4s,color .4s,border-color .4s,transform .2s;
+  text-decoration:none;
+  min-height:44px;min-width:120px;
+}
+.btn::before{
+  content:'';position:absolute;inset:0;background:linear-gradient(120deg,var(--deep-gold),var(--champagne),var(--gold));
+  transform:translateX(-105%);transition:transform .55s cubic-bezier(.16,.8,.24,1);z-index:-1;
+}
+.btn:hover{color:var(--ink);letter-spacing:.32em;border-color:var(--gold);}
+.btn:hover::before{transform:translateX(0);}
+.btn:active{transform:scale(0.96);transition:transform .1s;}
+.btn:focus{outline:2px solid var(--gold);outline-offset:4px;}
+.btn:focus:not(:focus-visible){outline:none;}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:4px;}
+@media(hover:none){.btn:active{background:rgba(217,184,119,.15);}}
+
+/* ---------- ornamental frame ---------- */
+.om{font-size:clamp(1.4rem,2vw,1.8rem);color:var(--champagne);opacity:.85;margin-bottom:.6rem;display:block;}
+
+/* ---------- bells top corners ---------- */
+.bell-deco{position:absolute;top:0;width:clamp(28px,4vw,34px);opacity:.75;z-index:3;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4));animation:swing 4.5s ease-in-out infinite;transform-origin:top center;}
+.bell-deco.left{left:5vw;}
+.bell-deco.right{right:5vw;}
+@keyframes swing{0%,100%{transform:rotate(-6deg);}50%{transform:rotate(6deg);}}
+.bell-deco.bell-sm{width:clamp(20px,3vw,24px);top:3vh;opacity:.55;animation-duration:5.5s;}
+.lotus-glow-icon{width:clamp(35px,5vw,42px);height:clamp(35px,5vw,42px);margin:0 auto 1rem;display:block;animation:lotusPulse 3.2s ease-in-out infinite;}
+@keyframes lotusPulse{0%,100%{opacity:.55;filter:drop-shadow(0 0 0px rgba(169,126,47,0));}50%{opacity:1;filter:drop-shadow(0 0 10px rgba(169,126,47,.55));}}
+
+/* ---------- music toggle ---------- */
+#music-toggle{
+  position:fixed;bottom:24px;left:24px;z-index:50;
+  width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--glass-brd);background:rgba(20,14,8,.45);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--champagne);
+  transition:box-shadow .3s,transform .3s;
+}
+#music-toggle:hover{transform:scale(1.08);}
+#music-toggle.playing{box-shadow:0 0 0 6px rgba(201,162,74,.15);}
+#music-toggle svg{width:18px;height:18px;}
+
+/* ---------- scroll progress ---------- */
+#scroll-progress{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--bronze),var(--gold),var(--champagne));z-index:60;width:0%;transition:width .1s;}
+
+/* ---------- loader ---------- */
+#loader{
+  position:fixed;inset:0;z-index:200;background:var(--ink);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2rem;
+  transition:opacity 1.1s ease, visibility 1.1s ease;
+}
+#loader.hide{opacity:0;visibility:hidden;pointer-events:none;}
+.loader-lotus{width:54px;height:54px;color:var(--champagne);animation:pulse 1.8s ease-in-out infinite;}
+@keyframes pulse{0%,100%{opacity:.4;transform:scale(.9);}50%{opacity:1;transform:scale(1.05);}}
+.loader-text{font-family:var(--display);letter-spacing:.35em;font-size:.7rem;color:var(--champagne);text-transform:uppercase;}
+
+/* ---------- gate / enter ---------- */
+#gate{position:fixed;inset:0;z-index:150;display:flex;align-items:center;justify-content:center;text-align:center;}
+#gate .bg-layer{animation:slowZoom 22s ease-in-out infinite alternate;transition:transform .1s ease-out;will-change:transform;}
+@keyframes slowZoom{0%{transform:scale(1.04);}100%{transform:scale(1.16);}}
+#gate .fog-layer{position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 85%, rgba(245,239,226,.16) 0%, rgba(245,239,226,0) 55%),
+             linear-gradient(180deg, rgba(20,14,8,0) 0%, rgba(20,14,8,.35) 100%);
+  animation:fogDrift 14s ease-in-out infinite alternate;}
+@keyframes fogDrift{0%{opacity:.55;transform:translateX(-2%);}100%{opacity:.85;transform:translateX(2%);}}
+#gate.hide{animation:gateOut 1.3s cubic-bezier(.7,0,.3,1) forwards;}
+@keyframes gateOut{to{opacity:0;visibility:hidden;transform:scale(1.08);}}
+#main-site{opacity:0;}
+#main-site.show{opacity:1;transition:opacity 1.4s ease;}
+#enter-btn{animation:enterGlow 3s ease-in-out infinite;transform:scale(1);transition:transform .35s ease,letter-spacing .4s,color .4s,border-color .4s;}
+#enter-btn:hover{transform:scale(1.05);}
+#enter-btn:active{transform:scale(.98);}
+@keyframes enterGlow{0%,100%{box-shadow:0 0 0 0 rgba(217,184,119,.0), 0 0 18px 2px rgba(217,184,119,.25);}50%{box-shadow:0 0 0 8px rgba(217,184,119,.06), 0 0 28px 6px rgba(217,184,119,.5);}}
+.gate-monogram{position:relative;animation:monogramPulse 4s ease-in-out infinite;transition:transform .4s ease,filter .4s ease;}
+.gate-monogram:hover{transform:scale(1.08);filter:drop-shadow(0 0 20px rgba(217,184,119,.75));}
+@keyframes monogramPulse{0%,100%{filter:drop-shadow(0 0 8px rgba(217,184,119,.4));}50%{filter:drop-shadow(0 0 16px rgba(217,184,119,.7));}}
+
+/* ---------- reduced motion support ---------- */
+@media(prefers-reduced-motion:reduce){
+  #gate .bg-layer{animation:none;transform:scale(1.08);}
+  .gate-monogram{animation:none;}
+  #enter-btn{animation:none;box-shadow:0 0 18px 2px rgba(217,184,119,.25);}
+  .scroll-hint{animation:none;opacity:.85;}
+  .fog-layer{animation:none;}
+  .bell-deco{animation:none;}
+  .lotus-glow-icon{animation:none;}
+}
+
+/* ---------- couple cards ---------- */
+.couple-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:2.5rem;align-items:center;margin-top:3rem;}
+.couple-card{text-align:center;}
+.couple-card .name-script{font-family:var(--script);font-size:clamp(2.6rem,5vw,3.8rem);color:var(--champagne);}
+.couple-card .role{font-size:clamp(.75rem,.9vw,.8rem);letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:.5rem 0 1rem;font-family:var(--display);}
+.couple-card .full-name{font-size:clamp(1.1rem,1.4vw,1.2rem);margin-bottom:.3rem;}
+.couple-card .parents{font-size:clamp(1rem,1.2vw,1.05rem);color:rgba(245,239,226,.75);line-height:1.6;}
+.couple-mid{width:clamp(56px,8vw,64px);height:clamp(56px,8vw,64px);border:1px solid var(--glass-brd);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--champagne);animation:midGlow 3.6s ease-in-out infinite;}
+@keyframes midGlow{0%,100%{box-shadow:0 0 0 0 rgba(217,184,119,0);}50%{box-shadow:0 0 22px 6px rgba(217,184,119,.35);}}
+@media(max-width:760px){.couple-grid{grid-template-columns:1fr;}.couple-mid{margin:0 auto;}}
+.contact-block{margin-top:1rem;padding-top:.9rem;border-top:1px solid rgba(217,184,119,.22);}
+.contact-label{font-size:clamp(.65rem,.8vw,.7rem);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-family:var(--display);display:block;margin-bottom:.35rem;}
+.contact-text{font-size:clamp(.92rem,1.05vw,.98rem);color:rgba(245,239,226,.8);line-height:1.6;}
+.contact-text a{color:rgba(245,239,226,.8);text-decoration:none;transition:color .3s;}
+.contact-text a:hover{color:var(--champagne);}
+
+/* ---------- story chapters ---------- */
+.chapters{display:flex;flex-direction:column;gap:5rem;margin-top:3rem;text-align:left;}
+.chapter{display:grid;grid-template-columns:70px 1fr;gap:1.6rem;align-items:start;position:relative;}
+.chapter::before{content:'';position:absolute;left:34px;top:70px;bottom:-5rem;width:1px;background:linear-gradient(180deg,var(--gold),transparent);}
+.chapter:last-child::before{display:none;}
+.chapter-num{width:clamp(60px,8vw,68px);height:clamp(60px,8vw,68px);border-radius:50%;border:1px solid var(--glass-brd);display:flex;align-items:center;justify-content:center;font-family:var(--display);color:var(--champagne);font-size:clamp(.9rem,1.2vw,1.05rem);background:rgba(20,14,8,.4);flex-shrink:0;transition:box-shadow .6s ease,border-color .6s ease,transform .6s ease;}
+.chapter{transition:opacity .7s ease;}
+.chapter:not(.active){opacity:.5;}
+.chapter.active .chapter-num{box-shadow:0 0 22px 5px rgba(217,184,119,.5);border-color:var(--gold);transform:scale(1.06);}
+.chapter h3{font-size:clamp(1.35rem,2.5vw,1.85rem);margin-bottom:.5rem;color:var(--ivory);}
+.chapter .tag{font-size:clamp(.7rem,.85vw,.75rem);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem;display:block;}
+.chapter p{max-width:560px;font-size:clamp(1.05rem,1.4vw,1.15rem);}
+
+/* ---------- lotus reveal ---------- */
+.lotus-wrap{position:relative;width:min(480px,85vw);aspect-ratio:1/1;margin:2.5rem auto 0;cursor:pointer;}
+.lotus-image{width:100%;height:100%;object-fit:contain;border-radius:50%;transition:opacity .8s ease,transform .6s cubic-bezier(.34,1.56,.64,1);filter:drop-shadow(0 0 20px rgba(217,184,119,.4));}
+.lotus-wrap:hover .lotus-image{transform:scale(1.04);filter:drop-shadow(0 0 30px rgba(217,184,119,.7));}
+.lotus-wrap{animation:lotusAttention 4s ease-in-out 3s infinite;}
+@keyframes lotusAttention{0%,95%,100%{transform:scale(1);}97.5%{transform:scale(1.02);}}
+.lotus-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;opacity:0;transition:opacity .8s ease;pointer-events:none;}
+.lotus-video.show{opacity:1;}
+.lotus-reveal-text{opacity:0;transition:opacity 1s ease .3s;margin-top:2.5rem;text-align:center;}
+.lotus-reveal-text.show{opacity:1;}
+.lotus-reveal-text .eyebrow{margin-bottom:.8rem;}
+.lotus-reveal-text h2{margin-bottom:.6rem;}
+.lotus-reveal-text p{margin-top:.5rem;}
+.lotus-hint{font-size:clamp(.78rem,.95vw,.88rem);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:1.2rem;opacity:.85;}
+.lotus-tap-hint{position:absolute;bottom:-3rem;left:50%;transform:translateX(-50%);font-size:clamp(.85rem,1vw,.95rem);letter-spacing:.28em;text-transform:uppercase;color:var(--champagne);opacity:.9;animation:tapPulse 2s ease-in-out infinite;display:flex;align-items:center;gap:.7rem;pointer-events:none;background:rgba(20,14,8,.4);padding:.6rem 1.2rem;border-radius:20px;border:1px solid rgba(217,184,119,.4);backdrop-filter:blur(4px);}
+.lotus-tap-hint svg{width:20px;height:20px;animation:tapBounce 2s ease-in-out infinite;}
+.lotus-tap-hint::before{content:'';position:absolute;inset:-2px;border-radius:22px;background:linear-gradient(45deg,var(--champagne),var(--gold),var(--champagne));opacity:.3;z-index:-1;animation:borderGlow 3s ease-in-out infinite;}
+@keyframes tapPulse{0%,100%{opacity:.8;transform:translateX(-50%) scale(1);}50%{opacity:1;transform:translateX(-50%) scale(1.05);}}
+@keyframes tapBounce{0%,100%{transform:scale(1) rotate(0deg);}50%{transform:scale(1.2) rotate(-5deg);}}
+@keyframes borderGlow{0%,100%{opacity:.3;}50%{opacity:.7;}}
+.scroll-hint{font-size:clamp(.85rem,1.05vw,.95rem);letter-spacing:.26em;text-transform:uppercase;color:var(--champagne);opacity:.85;animation:scrollBounce 2.5s ease-in-out infinite;position:relative;filter:drop-shadow(0 2px 8px rgba(217,184,119,.4));}
+@keyframes scrollBounce{0%,100%{transform:translateY(0);opacity:.75;}50%{transform:translateY(8px);opacity:1;}}
+@keyframes scrollArrowBounce{0%,100%{transform:translateY(0);}50%{transform:translateY(4px);}}
+.spark{position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:50%;
+  background:radial-gradient(circle,#f5e6b8 0%,#c9a24a 60%,transparent 100%);
+  pointer-events:none;opacity:0;animation:sparkFly 1.1s cubic-bezier(.2,.7,.3,1) forwards;}
+@keyframes sparkFly{0%{opacity:1;transform:translate(-50%,-50%) scale(1);}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.2);}}
+.continue-btn{margin-top:2rem;opacity:0;pointer-events:none;transition:opacity .8s ease 1.6s;}
+.continue-btn.show{opacity:1;pointer-events:auto;}
+
+/* ---------- countdown ---------- */
+.countdown-grid{display:flex;gap:1.1rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem;}
+.count-box{width:clamp(85px,11vw,100px);padding:clamp(1.2rem,1.6vw,1.4rem) .5rem;border:1px solid var(--glass-brd);border-radius:6px;background:rgba(20,14,8,.35);backdrop-filter:blur(4px);}
+.count-num{font-family:var(--display);font-size:clamp(1.8rem,3.5vw,2.4rem);color:var(--champagne);font-variant-numeric:tabular-nums;}
+.count-label{font-size:clamp(.58rem,.75vw,.65rem);letter-spacing:.18em;text-transform:uppercase;color:var(--cream);margin-top:.3rem;}
+
+/* ---------- family cards ---------- */
+.family-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:3rem;text-align:left;}
+.family-card{
+  border:1px solid var(--glass-brd);border-radius:8px;padding:2.4rem 2rem;background:rgba(20,14,8,.38);
+  backdrop-filter:blur(6px);transition:transform .4s,box-shadow .4s,border-color .4s;
+}
+.family-card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(0,0,0,.35);border-color:var(--gold);}
+.family-card.reveal.in{animation:familyGlow 1.8s ease-out;}
+@keyframes familyGlow{0%{box-shadow:0 0 0 0 rgba(201,162,74,0);}35%{box-shadow:0 0 34px 6px rgba(201,162,74,.35);}100%{box-shadow:0 0 0 0 rgba(201,162,74,0);}}
+.family-card .fam-eyebrow{font-size:clamp(.72rem,.9vw,.78rem);letter-spacing:.25em;color:var(--gold);text-transform:uppercase;font-family:var(--display);}
+.family-card h3{font-size:clamp(1.5rem,2.7vw,2rem);margin:.5rem 0 1rem;}
+.fam-line{margin-top:.9rem;font-size:clamp(1.05rem,1.3vw,1.15rem);}
+.fam-role{font-size:clamp(.72rem,.9vw,.78rem);letter-spacing:.15em;text-transform:uppercase;color:var(--gold);opacity:.85;}
+@media(max-width:760px){.family-grid{grid-template-columns:1fr;}}
+
+/* ---------- celebrations ---------- */
+.celeb-list{display:flex;flex-direction:column;gap:2.2rem;margin-top:3rem;text-align:left;}
+.celeb-card{
+  display:grid;grid-template-columns:220px 1fr;gap:0;
+  border:1px solid var(--glass-brd);border-radius:10px;overflow:hidden;
+  background:rgba(20,14,8,.4);backdrop-filter:blur(6px);
+  opacity:0;transform:translateY(28px);
+  transition:opacity 1s cubic-bezier(.16,.8,.24,1), transform 1s cubic-bezier(.16,.8,.24,1),
+             box-shadow .6s ease, border-color .6s ease;
+  will-change:transform,opacity;
+}
+.celeb-card.in-view{opacity:1;transform:translateY(0);}
+.celeb-card.glow{box-shadow:0 0 34px 4px rgba(201,162,74,.32);border-color:var(--gold);}
+.celeb-media{position:relative;aspect-ratio:9/16;max-height:340px;overflow:hidden;background:var(--bronze);cursor:pointer;}
+.celeb-media video,.celeb-media .celeb-poster{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:transform .6s cubic-bezier(.16,.8,.24,1), filter .6s ease;
+  transform:translateZ(0);
+}
+.celeb-media .celeb-poster{background-size:cover;background-position:center;}
+/* .celeb-media::after{
+  content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(20,14,8,0) 55%,rgba(20,14,8,.65) 100%);
+} */
+/* Play button removed for cleaner look */
+.celeb-video-badge{position:absolute;bottom:12px;right:12px;z-index:2;background:rgba(20,14,8,.7);backdrop-filter:blur(4px);padding:.35rem .7rem;border-radius:4px;font-size:.7rem;letter-spacing:.05em;color:var(--champagne);pointer-events:none;}
+@media(hover:hover){
+  .celeb-card:hover .celeb-media video,.celeb-card:hover .celeb-media .celeb-poster{transform:scale(1.02);filter:brightness(1.06);}
+  .celeb-card:hover{box-shadow:0 20px 44px rgba(0,0,0,.4);border-color:var(--gold);}
+}
+.celeb-info{padding:1.8rem 2rem;display:flex;flex-direction:column;justify-content:center;gap:.35rem;}
+.celeb-info .fam-eyebrow{opacity:.8;}
+.celeb-info h3{font-size:clamp(1.4rem,2.5vw,1.8rem);margin:.2rem 0 .3rem;}
+.celeb-info .celeb-tagline{font-style:italic;color:var(--champagne);font-size:clamp(1rem,1.2vw,1.05rem);margin-bottom:.4rem;}
+.celeb-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.3rem;margin-top:.4rem;}
+.celeb-meta-item{display:flex;align-items:center;gap:.5rem;font-size:clamp(.9rem,1.05vw,.95rem);color:rgba(245,239,226,.8);}
+.celeb-meta-item svg{width:16px;height:16px;color:var(--champagne);flex-shrink:0;}
+.celeb-attire{margin-top:.7rem;padding-top:.7rem;border-top:1px solid rgba(217,184,119,.22);font-size:clamp(.88rem,1.05vw,.92rem);color:rgba(245,239,226,.75);}
+.celeb-attire b{color:var(--champagne);font-family:var(--display);font-weight:500;letter-spacing:.03em;}
+@media(max-width:760px){
+  .celeb-card{grid-template-columns:1fr;}
+  .celeb-media{aspect-ratio:16/10;max-height:none;}
+  .celeb-info{padding:1.5rem 1.4rem 1.7rem;}
+}
+@media(prefers-reduced-motion:reduce){
+  .celeb-card{opacity:1;transform:none;transition:none;}
+  .celeb-card.glow{box-shadow:none;}
+  .celeb-media video,.celeb-media .celeb-poster{transition:none;}
+}
+
+/* ---------- celebration fullscreen modal ---------- */
+#celeb-modal{
+  position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;
+  background:rgba(10,7,4,.86);backdrop-filter:blur(10px);
+  opacity:0;pointer-events:none;transition:opacity .45s ease;padding:4vh 4vw;
+}
+#celeb-modal.show{opacity:1;pointer-events:auto;}
+#celeb-modal .modal-inner{
+  position:relative;max-width:min(92vw,480px);width:100%;max-height:88vh;
+  aspect-ratio:9/16;border-radius:12px;overflow:hidden;
+  box-shadow:0 30px 80px rgba(0,0,0,.6);
+  transform:scale(.94);transition:transform .45s cubic-bezier(.16,.8,.24,1);
+}
+#celeb-modal.show .modal-inner{transform:scale(1);}
+#celeb-modal video{width:100%;height:100%;object-fit:cover;background:#000;}
+#celeb-modal-close{
+  position:absolute;top:14px;right:14px;z-index:2;width:38px;height:38px;border-radius:50%;
+  border:1px solid rgba(245,239,226,.5);background:rgba(20,14,8,.5);backdrop-filter:blur(4px);
+  display:flex;align-items:center;justify-content:center;color:var(--ivory);cursor:pointer;
+}
+#celeb-modal-close svg{width:16px;height:16px;}
+#celeb-modal .modal-caption{
+  position:absolute;left:0;right:0;bottom:0;z-index:1;padding:1.4rem 1.2rem 1.1rem;
+  background:linear-gradient(180deg,rgba(20,14,8,0),rgba(10,7,4,.85));
+  font-family:var(--display);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne);
+}
+
+/* ---------- cinematic full-screen celebrations ---------- */
+.celeb-full{
+  position:relative;min-height:100vh;width:100%;overflow:hidden;
+  display:flex;align-items:flex-end;justify-content:flex-start;
+  padding:0;
+}
+.celeb-full .celeb-video-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transform:translateZ(0) scale(1.02);will-change:opacity;backface-visibility:hidden;opacity:0;transition:opacity 1s ease;}
+.celeb-full.video-playing .celeb-video-bg{opacity:1;}
+.celeb-full .celeb-poster-bg{position:absolute;inset:0;background-size:cover;background-position:center;z-index:0;}
+.celeb-full .celeb-overlay{position:absolute;inset:0;z-index:1;pointer-events:none;}
+.celeb-full.theme-haldi .celeb-overlay{background:linear-gradient(180deg,rgba(60,42,10,.32) 0%,rgba(45,30,8,.52) 40%,rgba(30,20,5,.75) 65%,rgba(18,12,3,.97) 100%);}
+.celeb-full.theme-mehendi .celeb-overlay{background:linear-gradient(180deg,rgba(8,22,15,.32) 0%,rgba(7,18,12,.52) 40%,rgba(6,15,10,.78) 65%,rgba(4,10,7,.97) 100%);}
+.celeb-full.theme-wedding .celeb-overlay{background:linear-gradient(180deg,rgba(14,10,6,.26) 0%,rgba(14,10,6,.46) 40%,rgba(11,8,4,.72) 65%,rgba(7,5,2,.97) 100%);}
+.celeb-full.theme-reception .celeb-overlay{background:linear-gradient(180deg,rgba(22,15,5,.28) 0%,rgba(16,11,3,.48) 40%,rgba(12,8,2,.75) 65%,rgba(7,5,1,.97) 100%);}
+.celeb-full .celeb-full-content{position:relative;z-index:2;width:100%;padding:6vh 6vw 8vh;max-width:1000px;transition:opacity 1.1s ease;display:none;}
+.celeb-full.text-dim .celeb-full-content{opacity:.16;display:none;}
+.celeb-full.text-dim:hover .celeb-full-content,
+.celeb-full.text-dim.text-awake .celeb-full-content{opacity:1;display:none;}
+@media(hover:none){
+  .celeb-full.text-dim .celeb-full-content{opacity:.22;}
+}
+.celeb-full .celeb-full-eyebrow{font-family:var(--display);font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;margin-bottom:1rem;text-shadow:0 2px 10px rgba(0,0,0,.7);}
+.celeb-full.theme-haldi .celeb-full-eyebrow{color:#f1c869;}
+.celeb-full.theme-mehendi .celeb-full-eyebrow{color:#8fdca8;}
+.celeb-full .celeb-full-title{font-size:clamp(2.4rem,6.5vw,4.6rem);font-family:var(--display);font-weight:600;color:var(--ivory);margin-bottom:.6rem;text-shadow:0 4px 24px rgba(0,0,0,.65),0 2px 8px rgba(0,0,0,.6);}
+.celeb-full .celeb-full-tagline{font-style:italic;color:var(--champagne);font-size:clamp(1rem,1.6vw,1.3rem);margin-bottom:1.6rem;max-width:640px;text-shadow:0 2px 12px rgba(0,0,0,.7);}
+.celeb-full .celeb-full-meta{display:flex;flex-wrap:wrap;gap:.7rem 2rem;margin-bottom:1.4rem;}
+.celeb-full .celeb-full-meta-item{display:flex;align-items:center;gap:.6rem;font-size:.95rem;color:rgba(245,239,226,.92);text-shadow:0 2px 8px rgba(0,0,0,.7);}
+.celeb-full .celeb-full-meta-item svg{width:18px;height:18px;color:var(--champagne);flex-shrink:0;filter:drop-shadow(0 2px 4px rgba(0,0,0,.6));}
+.celeb-full .celeb-full-attire{font-size:.9rem;color:rgba(245,239,226,.82);padding-top:.9rem;border-top:1px solid rgba(217,184,119,.28);max-width:640px;text-shadow:0 2px 8px rgba(0,0,0,.7);}
+.celeb-full .celeb-full-attire b{color:var(--champagne);font-family:var(--display);font-weight:500;letter-spacing:.03em;}
+.celeb-full-ornament{position:absolute;top:6vh;left:50%;transform:translateX(-50%);z-index:2;font-size:1.6rem;color:var(--champagne);opacity:.85;display:none;}
+.celeb-expand-btn{
+  position:relative;width:48px;height:48px;border-radius:50%;
+  border:1px solid rgba(245,239,226,.45);background:rgba(20,14,8,.45);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;color:var(--ivory);cursor:pointer;
+  transition:transform .35s,border-color .35s;
+}
+.celeb-expand-btn:hover{transform:scale(1.08);border-color:var(--gold);}
+.celeb-expand-btn svg{width:18px;height:18px;}
+.celeb-expand-wrap{position:absolute;bottom:6vh;right:6vw;z-index:3;display:flex;flex-direction:column;align-items:center;gap:.6rem;}
+.celeb-duration-badge{
+  font-family:var(--display);font-size:.68rem;letter-spacing:.06em;color:var(--ivory);
+  background:rgba(20,14,8,.55);backdrop-filter:blur(6px);border:1px solid rgba(245,239,226,.28);
+  padding:.28rem .65rem;border-radius:20px;white-space:nowrap;pointer-events:none;
+}
+.celeb-scroll-next{position:absolute;bottom:2.4vh;left:50%;transform:translateX(-50%);z-index:2;text-align:center;pointer-events:none;margin:0;}
+.celeb-progress-nav{
+  position:fixed;top:50%;right:20px;transform:translateY(-50%);z-index:45;
+  display:flex;flex-direction:column;align-items:center;gap:.85rem;
+  opacity:0;visibility:hidden;pointer-events:none;transition:opacity .4s,visibility .4s;
+}
+.celeb-progress-nav.show{opacity:1;visibility:visible;pointer-events:auto;}
+.celeb-progress-nav .cpn-count{font-family:var(--display);font-size:.65rem;letter-spacing:.1em;color:var(--champagne);margin-bottom:.2rem;opacity:.9;}
+.celeb-progress-dot{
+  width:9px;height:9px;border-radius:50%;border:1px solid rgba(245,239,226,.55);background:transparent;
+  padding:0;cursor:pointer;transition:background .3s,transform .3s,border-color .3s;
+}
+.celeb-progress-dot:hover{transform:scale(1.25);border-color:var(--gold);}
+.celeb-progress-dot.active{background:var(--gold);border-color:var(--gold);transform:scale(1.35);}
+@media(max-width:900px){.celeb-progress-nav{display:none;}}
+.celeb-tap-play{
+  position:absolute;inset:0;z-index:2;display:none;align-items:center;justify-content:center;
+  background:transparent;border:none;cursor:pointer;pointer-events:none;
+}
+body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:flex;pointer-events:auto;}
+.celeb-tap-play .ctp-btn{
+  width:64px;height:64px;border-radius:50%;border:1px solid rgba(245,239,226,.5);
+  background:rgba(20,14,8,.5);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;
+  color:var(--ivory);transition:transform .3s,border-color .3s;
+}
+.celeb-tap-play:hover .ctp-btn{transform:scale(1.08);border-color:var(--gold);}
+.celeb-tap-play .ctp-btn svg{width:24px;height:24px;margin-left:3px;}
+.celeb-tap-play .ctp-label{position:absolute;bottom:34%;left:50%;transform:translateX(-50%);font-family:var(--display);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne);white-space:nowrap;}
+.celeb-full .celeb-full-content > *{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.16,.8,.24,1),transform 1s cubic-bezier(.16,.8,.24,1);}
+.celeb-full.in-view .celeb-full-content > *{opacity:1;transform:translateY(0);}
+.celeb-full.in-view .celeb-full-content > *:nth-child(2){transition-delay:.1s;}
+.celeb-full.in-view .celeb-full-content > *:nth-child(3){transition-delay:.2s;}
+.celeb-full.in-view .celeb-full-content > *:nth-child(4){transition-delay:.3s;}
+.celeb-full.in-view .celeb-full-content > *:nth-child(5){transition-delay:.4s;}
+@media(max-width:760px){
+  .celeb-full .celeb-full-content{padding:5vh 6vw 7vh;}
+}
+@media(prefers-reduced-motion:reduce){
+  .celeb-full .celeb-full-content > *{opacity:1;transform:none;transition:none;}
+  .celeb-full .celeb-full-content{transition:none;}
+  .celeb-full.text-dim .celeb-full-content{opacity:1;}
+}
+
+/* ---------- flip countdown ---------- */
+.flip-countdown{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem;}
+.flip-unit{display:flex;flex-direction:column;align-items:center;gap:.6rem;}
+.flip-card{position:relative;width:88px;height:104px;perspective:300px;}
+.flip-digit-face{
+  position:absolute;inset:0;border-radius:8px;background:linear-gradient(180deg,rgba(38,27,16,.92),rgba(18,12,7,.92));
+  border:1px solid var(--glass-brd);display:flex;align-items:center;justify-content:center;
+  font-family:var(--display);font-size:2.4rem;color:var(--champagne);font-variant-numeric:tabular-nums;
+  box-shadow:0 12px 26px rgba(0,0,0,.4);
+}
+.flip-digit-face::after{content:'';position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.4);}
+.flip-card.flipping .flip-digit-face{animation:flipDown .55s ease;}
+@keyframes flipDown{0%{transform:rotateX(0deg);}45%{transform:rotateX(-90deg);}55%{transform:rotateX(-90deg);}100%{transform:rotateX(0deg);}}
+.flip-label{font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--cream);}
+@media(max-width:520px){.flip-card{width:64px;height:78px;}.flip-digit-face{font-size:1.7rem;}}
+
+/* ---------- gallery ---------- */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:3rem;}
+.gallery-item{position:relative;aspect-ratio:1/1;border-radius:8px;overflow:hidden;cursor:pointer;border:1px solid var(--glass-brd);opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.16,.8,.24,1),transform .9s cubic-bezier(.16,.8,.24,1);}
+.gallery-item.in-view{opacity:1;transform:translateY(0);}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.16,.8,.24,1),filter .6s ease;}
+.gallery-item:hover img{transform:scale(1.09);filter:brightness(1.08);}
+.gallery-item::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,8,0) 60%,rgba(20,14,8,.55) 100%);pointer-events:none;}
+.gallery-item .gallery-cap{position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;font-family:var(--display);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--champagne);z-index:1;}
+#gallery-lightbox{position:fixed;inset:0;z-index:130;display:flex;align-items:center;justify-content:center;background:rgba(10,7,4,.92);backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:opacity .4s ease;padding:4vh 4vw;}
+#gallery-lightbox.show{opacity:1;pointer-events:auto;}
+#gallery-lightbox img{max-width:92vw;max-height:86vh;border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:scale(.95);transition:transform .4s cubic-bezier(.16,.8,.24,1);}
+#gallery-lightbox.show img{transform:scale(1);}
+#gallery-lightbox-close{position:absolute;top:24px;right:24px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(245,239,226,.5);background:rgba(20,14,8,.5);display:flex;align-items:center;justify-content:center;color:var(--ivory);cursor:pointer;}
+#gallery-lightbox-close svg{width:16px;height:16px;}
+
+/* ---------- section transition ornament (light rays) ---------- */
+.section-transition{position:relative;height:14vh;width:100%;overflow:hidden;background:var(--ink);z-index:2;}
+.section-transition svg{width:100%;height:100%;display:block;}
+
+/* ---------- venue ---------- */
+.venue-card{border:1px solid var(--glass-brd);border-radius:10px;overflow:hidden;background:rgba(20,14,8,.4);backdrop-filter:blur(6px);margin-top:2.5rem;text-align:left;}
+.venue-head{padding:2rem 2.2rem;border-bottom:1px solid var(--glass-brd);}
+.venue-body{display:grid;grid-template-columns:1fr 1fr;gap:0;}
+.venue-col{padding:2rem 2.2rem;}
+.venue-col:first-child{border-right:1px solid var(--glass-brd);}
+.reach-item{display:flex;gap:1rem;align-items:flex-start;margin-bottom:1.3rem;}
+.reach-item svg{width:20px;height:20px;color:var(--champagne);flex-shrink:0;margin-top:.2rem;}
+.reach-item b{display:block;font-size:1rem;}
+.reach-item span{font-size:.9rem;color:rgba(245,239,226,.7);}
+.stay-strip{display:flex;flex-wrap:wrap;gap:1rem;padding:1.6rem 2.2rem 2.2rem;border-top:1px solid var(--glass-brd);}
+.stay-chip{flex:1 1 150px;border:1px solid var(--glass-brd);border-radius:6px;padding:.9rem 1rem;font-size:.85rem;}
+.stay-chip b{display:block;font-family:var(--display);font-size:.8rem;letter-spacing:.05em;margin-bottom:.25rem;}
+.venue-actions{display:flex;gap:1rem;flex-wrap:wrap;padding:1.8rem 2.2rem 2.2rem;}
+@media(max-width:760px){.venue-body{grid-template-columns:1fr;}.venue-col:first-child{border-right:none;border-bottom:1px solid var(--glass-brd);}}
+.events-venue-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:2.5rem;text-align:left;}
+.event-venue-card{border:1px solid var(--glass-brd);border-radius:10px;padding:1.6rem 1.5rem;background:rgba(20,14,8,.4);backdrop-filter:blur(6px);}
+.event-venue-card .ev-eyebrow{display:block;font-family:var(--display);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;}
+.event-venue-card h4{font-family:var(--display);font-size:clamp(1.1rem,1.6vw,1.3rem);color:var(--ivory);margin-bottom:.6rem;}
+.event-venue-card .ev-item{display:flex;gap:.6rem;align-items:flex-start;font-size:.88rem;color:rgba(245,239,226,.78);margin-bottom:.5rem;}
+.event-venue-card .ev-item svg{width:16px;height:16px;color:var(--champagne);flex-shrink:0;margin-top:.15rem;}
+.event-venue-card .ev-map{display:inline-block;margin-top:.5rem;font-size:.78rem;letter-spacing:.08em;color:var(--champagne);text-decoration:underline;text-underline-offset:3px;}
+
+/* ---------- RSVP ---------- */
+.rsvp-card{max-width:560px;margin:2.5rem auto 0;border:1px solid var(--glass-brd);border-radius:10px;padding:2.6rem 2.2rem;background:rgba(20,14,8,.45);backdrop-filter:blur(8px);text-align:left;}
+.field{margin-bottom:1.4rem;}
+.field label{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;}
+.field input,.field select,.field textarea{
+  width:100%;background:rgba(245,239,226,.05);border:1px solid var(--glass-brd);border-radius:4px;
+  padding:.85rem 1rem;color:var(--ivory);font-family:var(--serif);font-size:1rem;transition:border-color .3s,background .3s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);background:rgba(245,239,226,.09);}
+.field textarea{resize:vertical;min-height:80px;}
+.rsvp-submit{width:100%;margin-top:.6rem;justify-content:center;}
+#rsvp-msg{margin-top:1.2rem;font-size:.95rem;color:var(--champagne);display:none;}
+
+/* ---------- footer / thank you ---------- */
+.footer-content .script-lg{margin-bottom:.5rem;}
+.footer-meta{margin-top:3rem;font-size:.75rem;letter-spacing:.15em;color:rgba(245,239,226,.55);}
+#footer .bg-layer{animation:slowZoom 26s ease-in-out infinite alternate;}
+#footer::after{content:'';position:absolute;left:0;right:0;bottom:0;height:22vh;z-index:1;
+  background:linear-gradient(180deg, rgba(20,14,8,0) 0%, var(--ink) 100%);pointer-events:none;}
+
+/* ---------- misc ---------- */
+.icon-row{display:flex;justify-content:center;gap:2.4rem;margin-top:2.6rem;flex-wrap:wrap;}
+.icon-item{display:flex;flex-direction:column;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--cream);}
+.icon-item svg{width:26px;height:26px;color:var(--champagne);}
+
+::-webkit-scrollbar{width:8px;}
+::-webkit-scrollbar-track{background:var(--ink);}
+::-webkit-scrollbar-thumb{background:var(--bronze);border-radius:4px;}
+
+/* ---------- accessibility ---------- */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.skip-link{position:absolute;top:-40px;left:0;background:var(--gold);color:var(--ink);padding:8px 12px;z-index:9999;text-decoration:none;}
+.skip-link:focus{top:0;}
+
+/* ---------- back to top button ---------- */
+#back-to-top{position:fixed;bottom:90px;left:24px;z-index:50;width:46px;height:46px;border-radius:50%;border:1px solid var(--glass-brd);background:rgba(20,14,8,.5);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--champagne);opacity:0;visibility:hidden;transform:translateY(20px);transition:opacity .3s,visibility .3s,transform .3s,box-shadow .3s;}
+#back-to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+#back-to-top:hover{box-shadow:0 0 20px rgba(217,184,119,.5);transform:translateY(-4px);}
+#back-to-top svg{width:20px;height:20px;}
+
+/* ---------- micro animations ---------- */
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 8px rgba(217,184,119,.3));}50%{filter:drop-shadow(0 0 16px rgba(217,184,119,.6));}}
+.om{animation:float 4s ease-in-out infinite;}
+.divider svg{animation:float 3s ease-in-out infinite;}
+
+/* ---------- hero mobile enhancements ---------- */
+@media(max-width:600px){
+  #gate .content{padding:0 5vw;}
+  #gate .eyebrow{font-size:.68rem;letter-spacing:.32em;margin-bottom:1rem;}
+  #gate .script-lg{font-size:2.6rem;margin:.8rem 0;}
+  #gate p{font-size:1.05rem;line-height:1.65;margin:.6rem 0;}
+  #gate .gate-monogram{margin:1.6rem 0;}
+  #gate .gate-monogram svg{width:56px;height:56px;}
+  .scroll-hint{font-size:.75rem;margin-top:.8rem;}
+}
+
+/* ---------- touch device optimizations ---------- */
+@media(hover:none){
+  .gate-monogram{animation:monogramPulse 3s ease-in-out infinite;}
+  #enter-btn{box-shadow:0 0 22px 3px rgba(217,184,119,.35);}
+  #enter-btn:active{transform:scale(.96);transition:transform .15s ease;}
+}
+
+@media(max-width:600px){
+  .section{padding:7vh 6vw;}
+  .couple-grid{gap:1.8rem;}
+  .couple-card .name-script{font-size:2.4rem;}
+  .eyebrow{font-size:.78rem;letter-spacing:.32em;}
+  .display-xl{font-size:2.4rem;}
+  .display-lg{font-size:1.9rem;}
+  .script-lg{font-size:3rem;}
+  p{font-size:1.05rem;line-height:1.65;}
+  .lede{font-size:1.15rem;}
+  .om{font-size:1.4rem;}
+}margin:.3rem 0 .6rem;}
+  .couple-card .parents{font-size:.85rem;}
+  .couple-mid{width:44px;height:44px;}
+  .couple-mid svg{width:18px;height:18px;}
+}
+</style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<div id="cursor-dot"></div>
+<div id="scroll-progress"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <svg class="loader-lotus" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+    <path d="M32 54C32 54 14 46 14 30C14 22 20 16 26 16C29 16 32 18 32 22C32 18 35 16 38 16C44 16 50 22 50 30C50 46 32 54 32 54Z"/>
+    <path d="M32 54C32 54 22 44 22 32C22 26 26 22 32 22C38 22 42 26 42 32C42 44 32 54 32 54Z"/>
+  </svg>
+  <div class="loader-text">Preparing a Sacred Journey</div>
+</div>
+
+<!-- GATE / ENTER -->
+<div id="gate" role="main" aria-label="Wedding invitation entrance">
+  <div class="bg-layer" style="background-image:url(assets/images/02_Hero_Landscape.jpg);" role="img" aria-label="Romantic temple landscape background"></div>
+  <div class="fog-layer" aria-hidden="true"></div>
+  <div class="bg-fade dark" aria-hidden="true"></div>
+  <div class="content" style="max-width:640px;">
+    <div class="script script-lg reveal in" style="margin:0 0 .8rem;font-size:clamp(3.2rem,8vw,6.5rem);" role="text" aria-label="Names of the couple">Harikrishnan R.<br>&amp; Athira Gireesh</div>
+    <span class="eyebrow reveal in reveal-delay-1" role="text" style="font-size:.88rem;letter-spacing:.35em;opacity:1;">Are Getting Married</span>
+    <div class="gate-monogram" style="margin:2.2rem 0 2rem;display:flex;justify-content:center;" role="img" aria-label="Monogram with initials H and A">
+      <div class="reveal in reveal-delay-2">
+        <svg width="70" height="70" viewBox="0 0 64 64" fill="none" stroke="#d9b877" stroke-width="1" aria-hidden="true">
+          <circle cx="32" cy="32" r="30"/>
+          <text x="32" y="37.5" text-anchor="middle" font-family="Cinzel" font-size="14" fill="#d9b877" stroke="none">H &amp; A</text>
+        </svg>
+      </div>
+    </div>
+    <p class="lede reveal in reveal-delay-2" style="font-size:clamp(1.12rem,2vw,1.38rem);margin-top:.5rem;margin-bottom:2.2rem;font-weight:400;">Join us as we begin our forever</p>
+    <button id="enter-btn" class="btn reveal in reveal-delay-3" aria-label="Enter wedding website" style="font-size:.85rem;padding:1.15rem 2.8rem;">
+      Begin Our Journey
+    </button>
+    <div class="scroll-hint reveal in reveal-delay-4" role="status" aria-live="polite" style="margin-top:2rem;">Tap to Begin</div>
+  </div>
+</div>
+
+<button id="music-toggle" aria-label="Toggle music">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+</button>
+<button id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+<audio id="bg-audio" loop preload="auto" src="vidssave.com Mahadev theme music LOW.mp4"></audio>
+
+<div id="main-site">
+
+<!-- HERO -->
+<section class="section" id="hero">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/01_Hero_Portrait.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <img class="bell-deco left" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+  <img class="bell-deco right" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+  <div class="content">
+    <span class="om reveal">ॐ</span>
+    <span class="eyebrow reveal reveal-delay-1" style="font-size:clamp(.75rem,1vw,.95rem);">Every Soul Has A Journey</span>
+    <!-- <h1 class="display-xl reveal reveal-delay-2">Some journeys are written before <span class="script" style="font-size:1.05em;">time</span> itself</h1> -->
+    <h1 class="display-xl reveal reveal-delay-2">
+      <span class="script" style="display:block;font-size:clamp(3rem,8.2vw,6.4rem);color:var(--champagne);text-shadow:0 0 40px rgba(217,184,119,.6),0 4px 12px rgba(0,0,0,.4);">Harikrishnan R.</span>
+      <span style="display:block;font-size:clamp(1.8rem,5vw,4rem);margin:0 0.3em;color:var(--gold);">&amp;</span>
+      <span class="script" style="display:block;font-size:clamp(3rem,8.2vw,6.4rem);color:var(--champagne);text-shadow:0 0 40px rgba(217,184,119,.6),0 4px 12px rgba(0,0,0,.4);">Athira Gireesh</span>
+    </h1>
+    <p class="reveal reveal-delay-3" style="max-width:560px;margin:1.6rem auto 0;font-size:clamp(1.05rem,1.5vw,1.3rem);">Guided by divine timing, blessed by destiny — two souls were always meant to become one.</p>
+    <div class="divider reveal reveal-delay-4"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2 4-2 5-2 8a2 2 0 104 0c0-3-4-4-2-8z"/></svg></div>
+    <div class="lotus-hint reveal reveal-delay-4" style="font-size:clamp(.78rem,1vw,.92rem);">Scroll to Awaken the Story</div>
+  </div>
+</section>
+
+<!-- BLESSING -->
+<section class="section" id="blessing">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/06_Temple_Sunrise_Landscape.jpg);"></div>
+  <div class="bg-fade light"></div>
+  <img class="bell-deco left bell-sm" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" style="filter:sepia(.3) drop-shadow(0 4px 8px rgba(0,0,0,.25));">
+  <img class="bell-deco right bell-sm" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" style="filter:sepia(.3) drop-shadow(0 4px 8px rgba(0,0,0,.25));">
+  <div class="content" style="max-width:680px;">
+    <svg class="lotus-glow-icon reveal" viewBox="0 0 64 64" fill="none" stroke="#a97e2f" stroke-width="1.2">
+      <path d="M32 54C32 54 14 46 14 30C14 22 20 16 26 16C29 16 32 18 32 22C32 18 35 16 38 16C44 16 50 22 50 30C50 46 32 54 32 54Z"/>
+    </svg>
+    <span class="om reveal" style="color:var(--bronze);">ॐ</span>
+    <span class="eyebrow reveal reveal-delay-1" style="color:var(--bronze);">By The Grace Of The Divine</span>
+    <h2 class="display-lg reveal reveal-delay-2" style="color:var(--ink);">With hearts full of love<br>and gratitude</h2>
+    <p class="reveal reveal-delay-3" style="color:var(--brown);margin-top:1.4rem;">With the blessings of the Almighty and our elders, we cordially invite you and your family to grace the auspicious occasion of the marriage of our beloved son.</p>
+    <p class="reveal reveal-delay-4" style="color:var(--brown);margin-top:1rem;">Your presence will make this journey more meaningful. Your blessings will make it complete.</p>
+  </div>
+</section>
+
+<!-- MEET THE COUPLE -->
+<section class="section" id="couple">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/05_Temple_Sunrise_Portrait.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <div class="content" style="max-width:900px;">
+    <span class="eyebrow reveal">Two Souls, One Destiny</span>
+    <h2 class="display-lg reveal reveal-delay-1">Meet Harikrishnan &amp; Athira</h2>
+    <div class="couple-grid">
+      <div class="couple-card reveal reveal-delay-2">
+        <div class="name-script">Harikrishnan</div>
+        <div class="role">The Groom</div>
+        <div class="full-name">Harikrishnan R.</div>
+        <div class="parents">Son of Mrs. Latha Rajendran<br>&amp; Mr. Rajendran Pillai</div>
+        <div class="contact-block reveal reveal-delay-5">
+          <span class="contact-label">Address</span>
+          <div class="contact-text">Harithalayam, Navaikulam P.O.,<br>Navaikulam</div>
+        </div>
+        <div class="contact-block reveal fade-only reveal-delay-6">
+          <span class="contact-label">Contact</span>
+          <div class="contact-text"><a href="tel:+918075151282">+91 80751 51282</a><br><a href="tel:+916383785152">+91 63837 85152</a></div>
+        </div>
+      </div>
+      <div class="couple-mid reveal reveal-delay-3">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M20 8.5c0-2.5-2-4.5-4.5-4.5-1.5 0-2.8.7-3.5 1.9C11.3 4.7 10 4 8.5 4 6 4 4 6 4 8.5c0 5 8 11 8 11s8-6 8-11z"/></svg>
+      </div>
+      <div class="couple-card reveal reveal-delay-3">
+        <div class="name-script">Athira</div>
+        <div class="role">The Bride</div>
+        <div class="full-name">Athira Gireesh</div>
+        <div class="parents">Daughter of Sri. Gireesh Kumar<br>&amp; Smt. Sindhu Gireesh</div>
+        <div class="contact-block reveal reveal-delay-5">
+          <span class="contact-label">Address</span>
+          <div class="contact-text">Koonaniyil House, Velliappally,<br>Pala, Kottayam</div>
+        </div>
+      </div>
+    </div>
+    <div class="divider reveal reveal-delay-4" style="margin-top:3rem;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2 4-2 5-2 8a2 2 0 104 0c0-3-4-4-2-8z"/></svg></div>
+    <p class="script reveal reveal-delay-4" style="font-size:1.6rem;">Two hearts, one promise, a lifetime together.</p>
+  </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="section" id="story">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/04_Golden_Path_Portrait.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <div class="content" style="max-width:720px;">
+    <span class="eyebrow reveal">A Journey Written Before Time</span>
+    <h2 class="display-lg reveal reveal-delay-1">Our Story</h2>
+    <p class="reveal reveal-delay-2" style="margin-top:1rem;">Some stories are written long before they are told. Ours begins with the blessings of the Almighty and the love of our elders.</p>
+    <div class="chapters">
+      <div class="chapter reveal">
+        <div class="chapter-num">I</div>
+        <div><span class="tag">Destiny</span><h3>Written In The Stars</h3><p>Some bonds are woven long before they are seen. Quietly, patiently, destiny gathers two paths and sets them toward the same horizon.</p></div>
+      </div>
+      <div class="chapter reveal">
+        <div class="chapter-num">II</div>
+        <div><span class="tag">Trust</span><h3>Seasons Of Understanding</h3><p>Love is not hurried. It grows in gentle understanding, in shared dreams and comfortable silences, until two hearts feel like home.</p></div>
+      </div>
+      <div class="chapter reveal">
+        <div class="chapter-num">III</div>
+        <div><span class="tag">Blessings</span><h3>Blessed By Elders</h3><p>With the blessings of the Almighty and our elders, a promise took shape — made in prayer, and held in the warmth of family.</p></div>
+      </div>
+      <div class="chapter reveal">
+        <div class="chapter-num">IV</div>
+        <div><span class="tag">Families</span><h3>Two Homes, One Blessing</h3><p>From Navaikulam to Pala, two families and their traditions are now woven into one prayer, one celebration, one home.</p></div>
+      </div>
+      <div class="chapter reveal">
+        <div class="chapter-num">V</div>
+        <div><span class="tag">The Sacred Beginning</span><h3>Written Before Time</h3><p>What were once two journeys now walk as one — blessed by love, strengthened by faith, held together by destiny.</p></div>
+      </div>
+    </div>
+    <p class="script reveal" style="font-size:1.8rem;margin-top:3rem;">And now, we begin our forever.</p>
+  </div>
+</section>
+
+<!-- OUR CELEBRATIONS INTRO -->
+<section class="section" id="celebrations">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/03_Journey_Couple.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <div class="content" style="max-width:900px;">
+    <span class="eyebrow reveal">Every Moment, A Memory In The Making</span>
+    <h2 class="display-lg reveal reveal-delay-1">Our Celebrations</h2>
+    <p class="reveal reveal-delay-2" style="margin-top:1rem;">Four sacred chapters, one beautiful story. Join us as we celebrate love, tradition, and the beginning of forever.</p>
+    <div class="lotus-hint reveal reveal-delay-3">Scroll To Begin The Celebrations</div>
+  </div>
+</section>
+
+<!-- HALDI -->
+<section class="celeb-full theme-haldi" id="celeb-haldi" data-celeb-full data-theme="haldi" data-chapter="1">
+  <div class="celeb-poster-bg" style="background-image:url(assets/images/celeb-haldi-poster.jpg);"></div>
+  <video class="celeb-video-bg" data-src="assets/video/haldi.mp4" muted loop playsinline preload="none"></video>
+  <div class="celeb-overlay"></div>
+  <span class="celeb-full-ornament" style="color:#f1c869;">ॐ</span>
+  <button class="celeb-tap-play" type="button" aria-label="Play Haldi video" data-tap-play>
+    <span class="ctp-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+    <span class="ctp-label">Tap To Play</span>
+  </button>
+  <div class="celeb-expand-wrap">
+    <span class="celeb-duration-badge" hidden></span>
+    <button class="celeb-expand-btn" type="button" aria-label="Watch Haldi in fullscreen" data-open-modal data-title="Haldi" data-src="assets/video/haldi.mp4">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+  <div class="celeb-full-content">
+    <span class="celeb-full-eyebrow">Chapter One · Haldi</span>
+    <h3 class="celeb-full-title">A Golden Beginning</h3>
+    <p class="celeb-full-tagline">Golden blessings, laughter and love.</p>
+    <div class="celeb-full-meta">
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Tuesday, 26 January 2027</span>
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Mandapathil Heritage Home, Pala</span>
+    </div>
+  </div>
+  <p class="celeb-scroll-next scroll-hint" aria-hidden="true">Scroll For Next Chapter</p>
+</section>
+
+<!-- MEHENDI -->
+<section class="celeb-full theme-mehendi" id="celeb-mehendi" data-celeb-full data-theme="mehendi" data-chapter="2">
+  <div class="celeb-poster-bg" style="background-image:url(assets/images/celeb-mehendi-poster.jpg);"></div>
+  <video class="celeb-video-bg" data-src="assets/video/mehendi.mp4" muted loop playsinline preload="none"></video>
+  <div class="celeb-overlay"></div>
+  <span class="celeb-full-ornament" style="color:#8fdca8;">ॐ</span>
+  <button class="celeb-tap-play" type="button" aria-label="Play Mehendi video" data-tap-play>
+    <span class="ctp-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+    <span class="ctp-label">Tap To Play</span>
+  </button>
+  <div class="celeb-expand-wrap">
+    <span class="celeb-duration-badge" hidden></span>
+    <button class="celeb-expand-btn" type="button" aria-label="Watch Mehendi in fullscreen" data-open-modal data-title="Mehendi" data-src="assets/video/mehendi.mp4">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+  <div class="celeb-full-content">
+    <span class="celeb-full-eyebrow">Chapter Two · Mehendi</span>
+    <h3 class="celeb-full-title">Hands Painted With Love</h3>
+    <p class="celeb-full-tagline">Intricate patterns, joyful hearts and wishes drawn in henna.</p>
+    <div class="celeb-full-meta">
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Wednesday, 27 January 2027</span>
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Melankottu Devi Temple, Pala Edayattu</span>
+    </div>
+  </div>
+  <p class="celeb-scroll-next scroll-hint" aria-hidden="true">Scroll For Next Chapter</p>
+</section>
+
+<!-- WEDDING -->
+<section class="celeb-full theme-wedding" id="celeb-wedding" data-celeb-full data-theme="wedding" data-chapter="3">
+  <div class="celeb-poster-bg" style="background-image:url(assets/images/celeb-wedding-poster.jpg);"></div>
+  <video class="celeb-video-bg" data-src="assets/video/wedding.mp4" muted loop playsinline preload="none"></video>
+  <div class="celeb-overlay"></div>
+  <span class="celeb-full-ornament">ॐ</span>
+  <button class="celeb-tap-play" type="button" aria-label="Play Wedding video" data-tap-play>
+    <span class="ctp-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+    <span class="ctp-label">Tap To Play</span>
+  </button>
+  <div class="celeb-expand-wrap">
+    <span class="celeb-duration-badge" hidden></span>
+    <button class="celeb-expand-btn" type="button" aria-label="Watch Wedding in fullscreen" data-open-modal data-title="Wedding" data-src="assets/video/wedding.mp4">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+  <div class="celeb-full-content" style="max-width:900px;">
+    <span class="celeb-full-eyebrow">The Sacred Union · Wedding</span>
+    <h3 class="celeb-full-title" style="font-size:clamp(2.8rem,7.5vw,5.4rem);">The Moment We Become One</h3>
+    <p class="celeb-full-tagline script" style="font-size:clamp(1.3rem,2.6vw,1.9rem);font-style:normal;">"Two souls, one sacred vow, blessed by the divine."</p>
+    <div class="celeb-full-meta">
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Friday, 29 January 2027 · 1202 Makaram 15</span>
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Muhurtham 12:14 PM – 12:38 PM</span>
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Sunstar Convention Center, Pala</span>
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 17H4a2 2 0 01-2-2V7a2 2 0 012-2h1M22 12H12M17 7l5 5-5 5"/></svg>Departure from Residence: 7:00 AM</span>
+    </div>
+  </div>
+  <p class="celeb-scroll-next scroll-hint" aria-hidden="true">Scroll For Next Chapter</p>
+</section>
+
+<!-- RECEPTION -->
+<section class="celeb-full theme-reception" id="celeb-reception" data-celeb-full data-theme="reception" data-chapter="4">
+  <div class="celeb-poster-bg" style="background-image:url(assets/images/celeb-reception-poster.jpg);"></div>
+  <video class="celeb-video-bg" data-src="assets/video/reception.mp4" muted loop playsinline preload="none"></video>
+  <div class="celeb-overlay"></div>
+  <span class="celeb-full-ornament">ॐ</span>
+  <button class="celeb-tap-play" type="button" aria-label="Play Reception video" data-tap-play>
+    <span class="ctp-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+    <span class="ctp-label">Tap To Play</span>
+  </button>
+  <div class="celeb-expand-wrap">
+    <span class="celeb-duration-badge" hidden></span>
+    <button class="celeb-expand-btn" type="button" aria-label="Watch Reception in fullscreen" data-open-modal data-title="Reception" data-src="assets/video/reception.mp4">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+  <div class="celeb-full-content">
+    <span class="celeb-full-eyebrow">Chapter Four · Reception</span>
+    <h3 class="celeb-full-title">Celebrating Love Together</h3>
+    <p class="celeb-full-tagline">A celebration of love, togetherness and cherished company.</p>
+    <div class="celeb-full-meta">
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Sunday, 31 January 2027</span>
+      <span class="celeb-full-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Manoj Auditorium, Navaikulam</span>
+    </div>
+  </div>
+  <p class="celeb-scroll-next scroll-hint" aria-hidden="true">Continue The Journey</p>
+</section>
+
+<!-- CELEBRATIONS PROGRESS NAV -->
+<nav class="celeb-progress-nav" id="celeb-progress-nav" aria-label="Celebration chapters">
+  <span class="cpn-count" id="cpn-count">1 / 4</span>
+  <button class="celeb-progress-dot" type="button" data-target="celeb-haldi" aria-label="Go to Haldi"></button>
+  <button class="celeb-progress-dot" type="button" data-target="celeb-mehendi" aria-label="Go to Mehendi"></button>
+  <button class="celeb-progress-dot" type="button" data-target="celeb-wedding" aria-label="Go to Wedding"></button>
+  <button class="celeb-progress-dot" type="button" data-target="celeb-reception" aria-label="Go to Reception"></button>
+</nav>
+
+<div class="section-transition">
+  <svg viewBox="0 0 1000 100" preserveAspectRatio="none"><defs><linearGradient id="celebFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#241a12"/><stop offset="100%" stop-color="#241a12" stop-opacity="0"/></linearGradient></defs><rect width="1000" height="100" fill="url(#celebFade)"/></svg>
+</div>
+
+<!-- SACRED DATE REVEAL -->
+<section class="section" id="sacred-date">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/03_Journey_Couple.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <div class="content" style="max-width:640px;">
+    <span class="eyebrow reveal">Destiny Unfolds</span>
+    <h2 class="display-lg reveal reveal-delay-1">Every Sacred Beginning Has Its <span class="script">Chosen</span> Moment</h2>
+    <p class="reveal reveal-delay-2" style="margin-top:1rem;">Some moments are not decided by time. Time is chosen for them.<br>Touch the sacred lotus to reveal our divine hour.</p>
+    <div class="lotus-wrap" id="lotus-wrap">
+      <img class="lotus-image" id="lotus-image" src="assets/images/lotus-reveal.png" alt="Sacred Lotus">
+      <video class="lotus-video" id="lotus-video" muted playsinline src="assets/video/lotus-reveal.mp4"></video>
+      <div class="lotus-tap-hint" id="lotus-tap-hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 12l2 2 4-4"/>
+          <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+        </svg>
+        <span>Tap to Reveal</span>
+      </div>
+    </div>
+    <div class="lotus-reveal-text" id="lotus-text">
+      <div class="eyebrow" style="color:var(--gold);margin-bottom:.8rem;">Save The Date</div>
+      <h2 class="display-md" style="margin-bottom:.6rem;">Friday, 29 January 2027</h2>
+      <p style="margin-top:.5rem;font-size:clamp(1rem,1.4vw,1.2rem);">1202 Makaram 15 &nbsp;·&nbsp; 12:14 PM – 12:38 PM &nbsp;·&nbsp; The Divine Muhurtham</p>
+      <p class="script" style="font-size:clamp(1.3rem,2vw,1.6rem);margin-top:1.2rem;color:var(--champagne);">The stars aligned. Our forever begins.</p>
+      <button class="btn continue-btn" id="sacred-continue" style="margin-top:2rem;">Continue</button>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="section" id="countdown">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/06_Temple_Sunrise_Landscape.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <div class="content">
+    <span class="eyebrow reveal">Every Moment Brings Us Closer, A Lifetime Of Devotion</span>
+    <h2 class="display-lg reveal reveal-delay-1">The Countdown To Our Forever</h2>
+    <div class="flip-countdown reveal reveal-delay-2">
+      <div class="flip-unit"><div class="flip-card"><div class="flip-digit-face" id="cd-days">00</div></div><div class="flip-label">Days</div></div>
+      <div class="flip-unit"><div class="flip-card"><div class="flip-digit-face" id="cd-hours">00</div></div><div class="flip-label">Hours</div></div>
+      <div class="flip-unit"><div class="flip-card"><div class="flip-digit-face" id="cd-mins">00</div></div><div class="flip-label">Minutes</div></div>
+      <div class="flip-unit"><div class="flip-card"><div class="flip-digit-face" id="cd-secs">00</div></div><div class="flip-label">Seconds</div></div>
+    </div>
+    <div class="lede reveal reveal-delay-2" style="margin-top:1.2rem;">Wedding Muhurtham · 29 January 2027, 12:14 PM</div>
+    <p class="reveal reveal-delay-3" style="margin-top:2.2rem;font-style:italic;">"Written in the stars, sealed with love, blessed by the divine."</p>
+  </div>
+</section>
+
+<!-- FAMILIES -->
+<section class="section" id="families">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/05_Temple_Sunrise_Portrait.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <div class="content" style="max-width:920px;">
+    <span class="eyebrow reveal">Two Worlds, One Blessing</span>
+    <h2 class="display-lg reveal reveal-delay-1">Our Families</h2>
+    <p class="reveal reveal-delay-2" style="margin-top:1rem;">Behind every love story, there are two families who believed, blessed, and walked beside us. With their love, we became one.</p>
+    <div class="family-grid">
+      <div class="family-card reveal reveal-delay-3">
+        <span class="fam-eyebrow">With Love From</span>
+        <h3>The Harithalayam Family</h3>
+        <p style="font-style:italic;color:var(--champagne);">Where life begins and love never ends.</p>
+        <div class="fam-line"><span class="fam-role">Father</span><br>Rajendran Pillai</div>
+        <div class="fam-line"><span class="fam-role">Mother</span><br>Latha Rajendran</div>
+      </div>
+      <div class="family-card reveal reveal-delay-4">
+        <span class="fam-eyebrow">With Love From</span>
+        <h3>The Koonaniyil Family</h3>
+        <p style="font-style:italic;color:var(--champagne);">Rooted in values, bound by love.</p>
+        <div class="fam-line"><span class="fam-role">Father</span><br>Gireesh Kumar</div>
+        <div class="fam-line"><span class="fam-role">Mother</span><br>Sindhu Gireesh</div>
+      </div>
+    </div>
+    <p class="reveal reveal-delay-4" style="margin-top:2.4rem;">Thankful to both our families for being our strength, our support, and our forever.</p>
+  </div>
+</section>
+
+<!-- VENUE -->
+<section class="section" id="venue">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/02_Hero_Landscape.jpg);"></div>
+  <div class="bg-fade light"></div>
+  <div class="content" style="max-width:920px;color:var(--ink);">
+    <span class="eyebrow reveal" style="color:var(--bronze);">Join Us In The Abode Of Blessings</span>
+    <h2 class="display-lg reveal reveal-delay-1" style="color:var(--ink);">Travel &amp; Venue</h2>
+    <p class="reveal reveal-delay-2" style="color:var(--brown);margin-top:.8rem;">From wherever you travel, may this journey lead you to love, divinity and celebration.</p>
+
+    <div class="events-venue-grid reveal reveal-delay-3">
+      <div class="event-venue-card">
+        <span class="ev-eyebrow">Chapter One · Haldi</span>
+        <h4>Mandapathil Heritage Home</h4>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Tue, 26 Jan 2027</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Pala</div>
+        <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Mandapathil+Heritage+Home+Pala+Kerala" target="_blank" rel="noopener">Open In Maps</a>
+      </div>
+      <div class="event-venue-card">
+        <span class="ev-eyebrow">Chapter Two · Mehendi</span>
+        <h4>Melankottu Devi Temple</h4>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Wed, 27 Jan 2027</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Pala Edayattu</div>
+        <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Melankottu+Devi+Temple+Pala+Edayattu+Kerala" target="_blank" rel="noopener">Open In Maps</a>
+      </div>
+      <div class="event-venue-card">
+        <span class="ev-eyebrow">Chapter Three · Wedding</span>
+        <h4>Sunstar Convention Center</h4>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Fri, 29 Jan 2027 · Muhurtham 12:14 – 12:38 PM</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Pala</div>
+        <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Sunstar+Convention+Center+Pala+Kerala" target="_blank" rel="noopener">Open In Maps</a>
+      </div>
+      <div class="event-venue-card">
+        <span class="ev-eyebrow">Chapter Four · Reception</span>
+        <h4>Manoj Auditorium</h4>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Sun, 31 Jan 2027</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Navaikulam</div>
+        <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Manoj+Auditorium+Navaikulam+Kerala" target="_blank" rel="noopener">Open In Maps</a>
+      </div>
+    </div>
+
+    <div class="venue-card reveal reveal-delay-4" style="color:var(--ivory);margin-top:3rem;">
+      <div class="venue-head">
+        <span class="fam-eyebrow">Haldi Venue · Details</span>
+        <h3 style="margin-top:.4rem;">Mandapathil Heritage Home</h3>
+        <p style="margin-top:.4rem;color:rgba(245,239,226,.75);font-size:.95rem;">Pala, Kerala</p>
+      </div>
+      <div class="venue-body" style="grid-template-columns:1fr;">
+        <div class="venue-col" style="border-right:none;">
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><div><b>Date</b><span>Tuesday, 26 January 2027</span></div></div>
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg><div><b>Venue</b><span>Mandapathil Heritage Home, Pala</span></div></div>
+        </div>
+      </div>
+      <div class="venue-actions">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mandapathil+Heritage+Home+Pala+Kerala" target="_blank" rel="noopener">Open In Maps</a>
+        <a class="btn" href="tel:+918075151282">Call Us</a>
+        <a class="btn" href="https://wa.me/918075151282" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="venue-card reveal reveal-delay-4" style="color:var(--ivory);margin-top:2.5rem;">
+      <div class="venue-head">
+        <span class="fam-eyebrow">Mehendi Venue · Details</span>
+        <h3 style="margin-top:.4rem;">Melankottu Devi Temple</h3>
+        <p style="margin-top:.4rem;color:rgba(245,239,226,.75);font-size:.95rem;">Pala Edayattu, Kerala</p>
+      </div>
+      <div class="venue-body" style="grid-template-columns:1fr;">
+        <div class="venue-col" style="border-right:none;">
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><div><b>Date</b><span>Wednesday, 27 January 2027</span></div></div>
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg><div><b>Venue</b><span>Melankottu Devi Temple, Pala Edayattu</span></div></div>
+        </div>
+      </div>
+      <div class="venue-actions">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Melankottu+Devi+Temple+Pala+Edayattu+Kerala" target="_blank" rel="noopener">Open In Maps</a>
+        <a class="btn" href="tel:+918075151282">Call Us</a>
+        <a class="btn" href="https://wa.me/918075151282" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="venue-card reveal reveal-delay-4" style="color:var(--ivory);margin-top:2.5rem;">
+      <div class="venue-head">
+        <span class="fam-eyebrow">Wedding Venue · Details</span>
+        <h3 style="margin-top:.4rem;">Sunstar Convention Center</h3>
+        <p style="margin-top:.4rem;color:rgba(245,239,226,.75);font-size:.95rem;">Pala, Kerala</p>
+      </div>
+      <div class="venue-body" style="grid-template-columns:1fr;">
+        <div class="venue-col" style="border-right:none;">
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><div><b>Date</b><span>Friday, 29 January 2027 · 1202 Makaram 15</span></div></div>
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><div><b>Muhurtham</b><span>12:14 PM – 12:38 PM</span></div></div>
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 17H4a2 2 0 01-2-2V7a2 2 0 012-2h1M22 12H12M17 7l5 5-5 5"/></svg><div><b>Departure From Residence</b><span>7:00 AM</span></div></div>
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg><div><b>Venue</b><span>Sunstar Convention Center, Pala</span></div></div>
+        </div>
+      </div>
+      <div class="venue-actions">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sunstar+Convention+Center+Pala+Kerala" target="_blank" rel="noopener">Open In Maps</a>
+        <a class="btn" href="tel:+918075151282">Call Us</a>
+        <a class="btn" href="https://wa.me/918075151282" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="venue-card reveal reveal-delay-4" style="color:var(--ivory);margin-top:2.5rem;">
+      <div class="venue-head">
+        <span class="fam-eyebrow">Reception Venue · Details</span>
+        <h3 style="margin-top:.4rem;">Manoj Auditorium</h3>
+        <p style="margin-top:.4rem;color:rgba(245,239,226,.75);font-size:.95rem;">Navaikulam, Kerala</p>
+      </div>
+      <div class="venue-body">
+        <div class="venue-col reveal reveal-delay-4">
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><div><b>Date</b><span>Sunday, 31 January 2027</span></div></div>
+          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg><div><b>Venue</b><span>Manoj Auditorium, Navaikulam</span></div></div>
+        </div>
+        <div class="venue-col reveal reveal-delay-5">
+          <b style="font-family:var(--display);font-size:.85rem;letter-spacing:.1em;">Travel Tips</b>
+          <p style="margin-top:.8rem;font-size:.95rem;">Plan your travel a day in advance for a relaxed celebration. Road trips are always better together — share the joy from the very beginning.</p>
+          <p style="margin-top:.8rem;font-size:.95rem;">Take a moment at a temple along your way and begin this journey with gratitude and blessings. Your presence will make our celebration complete.</p>
+        </div>
+      </div>
+      <div class="venue-actions">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Manoj+Auditorium+Navaikulam+Kerala" target="_blank" rel="noopener">Open In Maps</a>
+        <a class="btn" href="tel:+918075151282">Call Us</a>
+        <a class="btn" href="https://wa.me/918075151282" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY (temporarily disabled — remove the surrounding comment to bring it back)
+<section class="section" id="gallery">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/04_Golden_Path_Portrait.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <div class="content" style="max-width:1000px;">
+    <span class="eyebrow reveal">Moments We Hold Close</span>
+    <h2 class="display-lg reveal reveal-delay-1">Gallery</h2>
+    <p class="reveal reveal-delay-2" style="margin-top:1rem;">A glimpse into our journey — captured in light, love and colour.</p>
+    <div class="gallery-grid" id="gallery-grid">
+      <div class="gallery-item" data-full="assets/images/01_Hero_Portrait.jpg"><img src="assets/images/01_Hero_Portrait.jpg" alt="Harikrishnan and Athira" loading="lazy"><span class="gallery-cap">The Beginning</span></div>
+      <div class="gallery-item" data-full="assets/images/02_Hero_Landscape.jpg"><img src="assets/images/02_Hero_Landscape.jpg" alt="Harikrishnan and Athira" loading="lazy"><span class="gallery-cap">Two Souls</span></div>
+      <div class="gallery-item" data-full="assets/images/03_Journey_Couple.jpg"><img src="assets/images/03_Journey_Couple.jpg" alt="Our Journey" loading="lazy"><span class="gallery-cap">Our Journey</span></div>
+      <div class="gallery-item" data-full="assets/images/04_Golden_Path_Portrait.jpg"><img src="assets/images/04_Golden_Path_Portrait.jpg" alt="Golden Path" loading="lazy"><span class="gallery-cap">The Golden Path</span></div>
+      <div class="gallery-item" data-full="assets/images/05_Temple_Sunrise_Portrait.jpg"><img src="assets/images/05_Temple_Sunrise_Portrait.jpg" alt="Temple Sunrise" loading="lazy"><span class="gallery-cap">Blessed Beginnings</span></div>
+      <div class="gallery-item" data-full="assets/images/06_Temple_Sunrise_Landscape.jpg"><img src="assets/images/06_Temple_Sunrise_Landscape.jpg" alt="Temple Sunrise" loading="lazy"><span class="gallery-cap">Sacred Grounds</span></div>
+      <div class="gallery-item" data-full="assets/images/celeb-haldi-poster.jpg"><img src="assets/images/celeb-haldi-poster.jpg" alt="Haldi" loading="lazy"><span class="gallery-cap">Haldi</span></div>
+      <div class="gallery-item" data-full="assets/images/celeb-mehendi-poster.jpg"><img src="assets/images/celeb-mehendi-poster.jpg" alt="Mehendi" loading="lazy"><span class="gallery-cap">Mehendi</span></div>
+      <div class="gallery-item" data-full="assets/images/celeb-wedding-poster.jpg"><img src="assets/images/celeb-wedding-poster.jpg" alt="Wedding" loading="lazy"><span class="gallery-cap">Wedding</span></div>
+      <div class="gallery-item" data-full="assets/images/celeb-reception-poster.jpg"><img src="assets/images/celeb-reception-poster.jpg" alt="Reception" loading="lazy"><span class="gallery-cap">Reception</span></div>
+      <div class="gallery-item" data-full="assets/images/07_Footer_Portrait.jpg"><img src="assets/images/07_Footer_Portrait.jpg" alt="Forever" loading="lazy"><span class="gallery-cap">Forever</span></div>
+    </div>
+  </div>
+</section>
+-->
+
+<!-- RSVP -->
+<section class="section" id="rsvp">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/03_Journey_Couple.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <div class="content" style="max-width:640px;">
+    <span class="eyebrow reveal">You Are Cordially Invited</span>
+    <h2 class="display-lg reveal reveal-delay-1">RSVP</h2>
+    <p class="reveal reveal-delay-2" style="margin-top:.8rem;">Kindly let us know if you'll be joining us for our sacred beginning.</p>
+    <form class="rsvp-card reveal reveal-delay-3" id="rsvp-form">
+      <div class="field"><label>Full Name</label><input type="text" id="rsvp-name" required placeholder="Your name"></div>
+      <div class="field"><label>Phone / WhatsApp</label><input type="tel" id="rsvp-phone" required placeholder="+91"></div>
+      <div class="field"><label>Will You Attend?</label>
+        <select id="rsvp-attend">
+          <option value="Joyfully Accepts">Joyfully Accepts</option>
+          <option value="Regretfully Declines">Regretfully Declines</option>
+        </select>
+      </div>
+      <div class="field"><label>Number Of Guests</label><input type="number" id="rsvp-guests" min="1" max="10" value="1"></div>
+      <div class="field"><label>A Message For The Couple (Optional)</label><textarea id="rsvp-note" placeholder="Your blessings..."></textarea></div>
+      <button type="submit" class="btn rsvp-submit">Send Blessings</button>
+      <div id="rsvp-msg"></div>
+    </form>
+  </div>
+</section>
+
+<!-- THANK YOU / FOOTER -->
+<section class="section" id="footer">
+  <div class="bg-layer parallax-bg" style="background-image:url(assets/images/07_Footer_Portrait.jpg);"></div>
+  <div class="bg-fade dark"></div>
+  <div class="content footer-content" style="max-width:600px;">
+    <span class="om reveal">ॐ</span>
+    <span class="eyebrow reveal reveal-delay-1">Thank You</span><br>
+    <div class="script script-lg reveal reveal-delay-2">Harikrishnan R.<br>&amp; Athira Gireesh</div><br>
+    <h2 class="display-md reveal reveal-delay-3">For Being Part Of Our Sacred Beginning</h2>
+    <p class="reveal reveal-delay-4" style="margin-top:1rem;">Your esteemed presence and blessings will make the occasion truly memorable.</p>
+    <div class="icon-row reveal reveal-delay-4">
+      <div class="icon-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M20 8.5c0-2.5-2-4.5-4.5-4.5-1.5 0-2.8.7-3.5 1.9C11.3 4.7 10 4 8.5 4 6 4 4 6 4 8.5c0 5 8 11 8 11s8-6 8-11z"/></svg>With Gratitude</div>
+      <div class="icon-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>29 Jan 2027</div>
+      <div class="icon-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 21c4-1 7-4 9-9 2 5 5 8 9 9M12 3v9"/></svg>Pala, Kerala</div>
+    </div>
+    <div class="footer-meta reveal reveal-delay-4" style="line-height:1.9;">With warm regards,<br>Latha Rajendran</div>
+    <div class="footer-meta reveal reveal-delay-4" style="line-height:1.9;margin-top:1.6rem;"><span style="text-transform:uppercase;color:var(--gold);">With Best Compliments From</span><br>Haritha R., Nidhin Kumar &amp; Anand Gireesh</div>
+  </div>
+</section>
+
+</div><!-- /#main-site -->
+
+<!-- CELEBRATION FULLSCREEN MODAL -->
+<div id="celeb-modal" aria-hidden="true">
+  <div class="modal-inner">
+    <button id="celeb-modal-close" type="button" aria-label="Close video">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <video id="celeb-modal-video" playsinline muted></video>
+    <div class="modal-caption" id="celeb-modal-caption"></div>
+  </div>
+</div>
+
+<!-- GALLERY LIGHTBOX -->
+<div id="gallery-lightbox" aria-hidden="true">
+  <button id="gallery-lightbox-close" type="button" aria-label="Close image">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <img id="gallery-lightbox-img" src="" alt="">
+</div>
+<script>
+const BELL_DATA_URI = "data:image/svg+xml;utf8," + encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 60'><line x1='20' y1='0' x2='20' y2='14' stroke='#d9b877' stroke-width='2'/><path d='M10 14 Q20 8 30 14 L32 40 Q20 48 8 40 Z' fill='#c9a24a' stroke='#7a5230' stroke-width='1.5'/><circle cx='20' cy='48' r='3' fill='#7a5230'/></svg>`);
+</script>
+<script>
+/* ================= ASSET WIRING ================= */
+/* Backgrounds and the lotus video are loaded directly via relative paths
+   in the HTML (assets/images/... and assets/video/...) — no JS needed. */
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('img.bell-deco').forEach(img => {
+    img.src = BELL_DATA_URI;
+  });
+  initLoader();
+});
+
+/* ================= LOADER ================= */
+function initLoader(){
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('loader').classList.add('hide');
+    }, 700);
+  });
+  // fallback in case load event already fired
+  setTimeout(() => document.getElementById('loader').classList.add('hide'), 2500);
+}
+
+/* ================= GATE / ENTER ================= */
+const gate = document.getElementById('gate');
+const mainSite = document.getElementById('main-site');
+const gateBgLayer = gate.querySelector('.bg-layer');
+
+// Parallax effect on mouse move for hero background
+gate.addEventListener('mousemove', (e) => {
+  if (gate.classList.contains('hide')) return;
+  const x = (e.clientX / window.innerWidth - 0.5) * 20;
+  const y = (e.clientY / window.innerHeight - 0.5) * 20;
+  gateBgLayer.style.transform = `scale(1.12) translate(${x}px, ${y}px)`;
+});
+
+function openGate(){
+  gate.classList.add('hide');
+  mainSite.classList.add('show');
+  document.body.style.overflow = 'auto';
+  tryPlayAudio();
+  setTimeout(() => { gate.style.display = 'none'; }, 1400);
+  // Announce to screen readers
+  setTimeout(() => {
+    const announcement = document.createElement('div');
+    announcement.setAttribute('role', 'status');
+    announcement.setAttribute('aria-live', 'polite');
+    announcement.className = 'sr-only';
+    announcement.textContent = 'Website content loaded';
+    document.body.appendChild(announcement);
+    setTimeout(() => announcement.remove(), 2000);
+  }, 1500);
+}
+
+document.getElementById('enter-btn').addEventListener('click', openGate);
+
+// Keyboard navigation - Enter or Space to open gate
+document.addEventListener('keydown', (e) => {
+  if (!gate.classList.contains('hide') && (e.key === 'Enter' || e.key === ' ')) {
+    if (e.target.tagName !== 'BUTTON' && e.target.tagName !== 'INPUT') {
+      e.preventDefault();
+      openGate();
+    }
+  }
+});
+
+document.body.style.overflow = 'hidden';
+let gateScrollArmed = false;
+window.addEventListener('wheel', () => {
+  if (!gateScrollArmed && !gate.classList.contains('hide')) {
+    gateScrollArmed = true;
+    openGate();
+  }
+}, { passive: true });
+
+/* ================= MUSIC TOGGLE ================= */
+const audioEl = document.getElementById('bg-audio');
+const musicBtn = document.getElementById('music-toggle');
+let audioPlaying = false;
+function tryPlayAudio(){
+  audioEl.play().then(() => {
+    audioPlaying = true;
+    musicBtn.classList.add('playing');
+  }).catch(() => { /* no audio source provided yet — silent no-op */ });
+}
+musicBtn.addEventListener('click', () => {
+  if (audioPlaying) {
+    audioEl.pause();
+    audioPlaying = false;
+    musicBtn.classList.remove('playing');
+  } else {
+    tryPlayAudio();
+  }
+});
+
+/* ================= CUSTOM CURSOR ================= */
+const cursorDot = document.getElementById('cursor-dot');
+window.addEventListener('mousemove', e => {
+  cursorDot.style.left = e.clientX + 'px';
+  cursorDot.style.top = e.clientY + 'px';
+});
+document.querySelectorAll('a,button,.lotus-wrap,input,textarea,select').forEach(el => {
+  el.addEventListener('mouseenter', () => { cursorDot.style.width='22px'; cursorDot.style.height='22px'; });
+  el.addEventListener('mouseleave', () => { cursorDot.style.width='8px'; cursorDot.style.height='8px'; });
+});
+
+/* ================= SCROLL PROGRESS ================= */
+const progressBar = document.getElementById('scroll-progress');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+  progressBar.style.width = scrolled + '%';
+}, { passive: true });
+
+/* ================= REVEAL ON SCROLL ================= */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('in');
+  });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+/* ================= STORY SCROLL HIGHLIGHT ================= */
+const chapterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    entry.target.classList.toggle('active', entry.isIntersecting);
+  });
+}, { threshold: 0, rootMargin: '-42% 0px -42% 0px' });
+document.querySelectorAll('.chapter').forEach(el => chapterObserver.observe(el));
+
+/* ================= PARALLAX BACKGROUNDS ================= */
+const parallaxEls = Array.from(document.querySelectorAll('.parallax-bg'));
+function updateParallax(){
+  const vh = window.innerHeight;
+  parallaxEls.forEach(el => {
+    const rect = el.parentElement.getBoundingClientRect();
+    const progress = (rect.top) / vh; // -N..1
+    const shift = progress * 40;
+    el.style.transform = `scale(1.12) translateY(${shift}px)`;
+  });
+}
+window.addEventListener('scroll', () => requestAnimationFrame(updateParallax), { passive: true });
+window.addEventListener('resize', updateParallax);
+updateParallax();
+
+/* ================= CELEBRATIONS — FULLSCREEN CINEMATIC SECTIONS ================= */
+(function(){
+  const sections = Array.from(document.querySelectorAll('[data-celeb-full]'));
+  if (!sections.length) return;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Respect data-saver / very slow connections: don't force-autoplay video,
+     let the guest tap to play instead. */
+  const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+  const saveData = !!(conn && (conn.saveData || ['slow-2g','2g'].includes(conn.effectiveType)));
+  const skipAutoplay = reduceMotion || saveData;
+  if (skipAutoplay) document.body.classList.add('celeb-manual-mode');
+
+  sections.forEach(sec => {
+    sec._video = sec.querySelector('video.celeb-video-bg');
+    sec._posterBg = sec.querySelector('.celeb-poster-bg');
+    sec._loaded = false;
+    sec._userPlayed = false;
+    sec._failed = false;
+    /* If a chapter video is missing or fails, keep the poster on screen —
+       never a blank section — and hide the play / fullscreen controls. */
+    if (sec._video) {
+      sec._video.addEventListener('error', () => failVideo(sec));
+      sec._video.addEventListener('loadedmetadata', () => {
+        const badge = sec.querySelector('.celeb-duration-badge');
+        const t = Math.round(sec._video.duration);
+        if (badge && isFinite(t) && t > 0) { badge.textContent = Math.floor(t/60) + ':' + String(t % 60).padStart(2,'0'); badge.hidden = false; }
+      });
+      if (location.protocol !== 'file:' && window.fetch) {
+        fetch(sec._video.getAttribute('data-src'), { method: 'HEAD', cache: 'no-store' })
+          .then(r => { if (r.status === 404 || r.status === 410) failVideo(sec); })
+          .catch(() => {});
+      }
+    }
+  });
+  function failVideo(sec){
+    if (sec._failed) return;
+    sec._failed = true;
+    clearTimeout(sec._fadeTimer);
+    sec.classList.remove('video-playing','text-dim','text-awake');
+    sec.classList.add('video-missing');
+  }
+
+  function loadVideo(sec){
+    const video = sec._video;
+    if (!video || sec._loaded || sec._failed) return;
+    sec._loaded = true;
+    video.src = video.getAttribute('data-src');
+    video.load();
+    /* The poster stays put underneath; the video fades in on top via
+       the .video-playing class once playback actually starts, so there's
+       never a gap between "poster gone" and "video visible". */
+  }
+  function playVideo(sec){
+    if (skipAutoplay && !sec._userPlayed) return; /* wait for a tap in manual mode */
+    const video = sec._video;
+    if (!video || sec._failed) return;
+    if (!sec._loaded) loadVideo(sec);
+    const p = video.play();
+    if (p && p.catch) p.catch(() => {});
+    sec.classList.add('video-playing');
+    scheduleTextFade(sec);
+  }
+  function pauseVideo(sec){
+    const video = sec._video;
+    if (video && !video.paused) video.pause();
+    sec.classList.remove('video-playing');
+    resetTextFade(sec);
+  }
+
+  /* ---- Fade the overlay text once the video is actually rolling, so the
+     footage reads clearly; a tap or hover brings the details back. ---- */
+  function scheduleTextFade(sec){
+    clearTimeout(sec._fadeTimer);
+    sec._fadeTimer = setTimeout(() => { sec.classList.add('text-dim'); }, 2800);
+  }
+  function resetTextFade(sec){
+    clearTimeout(sec._fadeTimer);
+    clearTimeout(sec._awakeTimer);
+    sec.classList.remove('text-dim', 'text-awake');
+  }
+  sections.forEach(sec => {
+    sec.addEventListener('click', (e) => {
+      if (e.target.closest('.celeb-expand-btn') || e.target.closest('.celeb-tap-play')) return;
+      if (!sec.classList.contains('text-dim')) return;
+      sec.classList.add('text-awake');
+      clearTimeout(sec._awakeTimer);
+      sec._awakeTimer = setTimeout(() => sec.classList.remove('text-awake'), 4000);
+    });
+  });
+
+  /* ---- Chapter progress nav ---- */
+  const progressNav = document.getElementById('celeb-progress-nav');
+  const progressDots = Array.from(document.querySelectorAll('.celeb-progress-dot'));
+  const progressCount = document.getElementById('cpn-count');
+  function updateProgressNav(activeSec){
+    if (!progressNav) return;
+    const idx = sections.indexOf(activeSec);
+    if (idx === -1) return;
+    progressDots.forEach((dot, i) => dot.classList.toggle('active', i === idx));
+    if (progressCount) progressCount.textContent = (idx + 1) + ' / ' + sections.length;
+    progressNav.classList.add('show');
+  }
+  progressDots.forEach(dot => {
+    dot.addEventListener('click', () => {
+      const target = document.getElementById(dot.getAttribute('data-target'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+  /* Hide the nav once we've scrolled fully before or past the celebration chapters */
+  const introMarker = document.getElementById('celebrations');
+  const afterMarker = document.getElementById('sacred-date');
+  if (progressNav && introMarker) {
+    new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.intersectionRatio > 0.7) progressNav.classList.remove('show'); });
+    }, { threshold: [0, 0.7] }).observe(introMarker);
+  }
+  if (progressNav && afterMarker) {
+    new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.intersectionRatio > 0.3) progressNav.classList.remove('show'); });
+    }, { threshold: [0, 0.3] }).observe(afterMarker);
+  }
+
+  /* ---- Tap-to-play (manual mode: reduced motion / data saver) ---- */
+  document.querySelectorAll('[data-tap-play]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const sec = btn.closest('[data-celeb-full]');
+      if (!sec) return;
+      sec._userPlayed = true;
+      loadVideo(sec);
+      playVideo(sec);
+    });
+  });
+
+  if (!reduceMotion) {
+    const lazyObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting && !skipAutoplay) loadVideo(entry.target); });
+    }, { rootMargin: '70% 0px 70% 0px', threshold: 0.01 });
+
+    /* Only the section most in-view plays; every other section pauses — never play all together.
+       Hysteresis (play above 60%, only pause below 25%) stops rapid toggling — and the
+       resulting flicker/shake — while the section hovers right at a threshold edge. */
+    const playObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const sec = entry.target;
+        const ratio = entry.intersectionRatio;
+        if (ratio >= 0.6) {
+          sections.forEach(other => { if (other !== sec) pauseVideo(other); });
+          sec.classList.add('in-view');
+          updateProgressNav(sec);
+          playVideo(sec);
+        } else if (ratio <= 0.25) {
+          sec.classList.remove('in-view');
+          pauseVideo(sec);
+        }
+      });
+    }, { threshold: [0, 0.25, 0.6, 0.9] });
+
+    sections.forEach(sec => { lazyObserver.observe(sec); playObserver.observe(sec); });
+  } else {
+    sections.forEach(sec => { sec.classList.add('in-view'); });
+  }
+
+  /* Fullscreen modal (shared with expand buttons) */
+  const modal = document.getElementById('celeb-modal');
+  const modalVideo = document.getElementById('celeb-modal-video');
+  const modalCaption = document.getElementById('celeb-modal-caption');
+  const modalClose = document.getElementById('celeb-modal-close');
+  let lastScrollY = 0;
+
+  let musicWasPlayingBeforeModal = false;
+  function openModal(btn){
+    const src = btn.getAttribute('data-src');
+    const owner = btn.closest('[data-celeb-full]');
+    if (!src || (owner && owner._failed)) return;
+    lastScrollY = window.scrollY;
+    modalVideo.src = src;
+    modalCaption.textContent = btn.getAttribute('data-title') || '';
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    /* Keep background music playing - don't pause it */
+    modalVideo.muted = true; // Keep video muted so background music continues
+    const p = modalVideo.play();
+    if (p && p.catch) p.catch(() => { modalVideo.muted = true; modalVideo.play().catch(()=>{}); });
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden', 'true');
+    modalVideo.pause();
+    modalVideo.removeAttribute('src');
+    modalVideo.load();
+    document.body.style.overflow = '';
+    window.scrollTo({ top: lastScrollY, behavior: 'auto' });
+    /* No need to resume music since it never stopped */
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(btn => {
+    btn.addEventListener('click', (e) => { e.stopPropagation(); openModal(btn); });
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalVideo.addEventListener('error', () => { if (modalVideo.getAttribute('src') && modal.classList.contains('show')) closeModal(); });
+  modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+})();
+
+/* ================= GALLERY ================= */
+(function(){
+  const items = Array.from(document.querySelectorAll('.gallery-item'));
+  if (!items.length) return;
+  const galleryObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('in-view'); });
+  }, { threshold: 0.12 });
+  items.forEach(el => galleryObserver.observe(el));
+
+  const lightbox = document.getElementById('gallery-lightbox');
+  const lightboxImg = document.getElementById('gallery-lightbox-img');
+  const lightboxClose = document.getElementById('gallery-lightbox-close');
+
+  function openLightbox(item){
+    lightboxImg.src = item.getAttribute('data-full');
+    lightboxImg.alt = item.querySelector('img') ? item.querySelector('img').alt : '';
+    lightbox.classList.add('show');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox(){
+    lightbox.classList.remove('show');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+  items.forEach(item => item.addEventListener('click', () => openLightbox(item)));
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && lightbox.classList.contains('show')) closeLightbox(); });
+})();
+
+/* ================= LOTUS REVEAL ================= */
+const lotusWrap = document.getElementById('lotus-wrap');
+const lotusImage = document.getElementById('lotus-image');
+const lotusVideoEl = document.getElementById('lotus-video');
+const lotusText = document.getElementById('lotus-text');
+const sacredContinueBtn = document.getElementById('sacred-continue');
+const lotusTapHint = document.getElementById('lotus-tap-hint');
+let lotusOpened = false;
+let lotusVideoFailed = false;
+lotusVideoEl.addEventListener('error', () => { lotusVideoFailed = true; });
+function burstGoldParticles(container){
+  const n = window.innerWidth < 700 ? 16 : 26;
+  for (let i = 0; i < n; i++){
+    const s = document.createElement('span');
+    s.className = 'spark';
+    const angle = Math.random() * Math.PI * 2;
+    const dist = 60 + Math.random() * 140;
+    s.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+    s.style.setProperty('--dy', Math.sin(angle) * dist + 'px');
+    s.style.animationDelay = (Math.random() * 0.15) + 's';
+    container.appendChild(s);
+    s.addEventListener('animationend', () => s.remove());
+  }
+}
+lotusWrap.addEventListener('click', () => {
+  if (lotusOpened) return;
+  lotusOpened = true;
+  lotusWrap.style.filter = 'drop-shadow(0 0 24px rgba(217,184,119,.85))';
+  lotusTapHint.style.opacity = '0';
+  lotusTapHint.style.visibility = 'hidden';
+  lotusTapHint.style.pointerEvents = 'none';
+  burstGoldParticles(lotusWrap);
+  setTimeout(() => {
+    /* Only swap the still lotus for the video once the video really plays;
+       if it is missing, the still lotus simply stays on screen. */
+    if (lotusVideoFailed) return;
+    const swap = () => { lotusVideoEl.classList.add('show'); lotusImage.style.opacity = '0'; };
+    const pr = lotusVideoEl.play();
+    if (pr && pr.then) pr.then(swap).catch(()=>{}); else swap();
+  }, 250);
+  setTimeout(() => lotusText.classList.add('show'), 700);
+  setTimeout(() => sacredContinueBtn.classList.add('show'), 900);
+});
+sacredContinueBtn.addEventListener('click', () => {
+  document.getElementById('countdown').scrollIntoView({ behavior: 'smooth' });
+});
+
+/* ================= COUNTDOWN ================= */
+const weddingDate = new Date('2027-01-29T12:14:00+05:30').getTime();
+function tickCountdown(){
+  const now = Date.now();
+  let diff = weddingDate - now;
+  if (diff < 0) diff = 0;
+  const d = Math.floor(diff / (1000*60*60*24));
+  const h = Math.floor((diff / (1000*60*60)) % 24);
+  const m = Math.floor((diff / (1000*60)) % 60);
+  const s = Math.floor((diff / 1000) % 60);
+  const pad = n => String(n).padStart(2,'0');
+  setFlipDigit('cd-days', pad(d));
+  setFlipDigit('cd-hours', pad(h));
+  setFlipDigit('cd-mins', pad(m));
+  setFlipDigit('cd-secs', pad(s));
+}
+function setFlipDigit(id, value){
+  const face = document.getElementById(id);
+  if (!face) return;
+  if (face.textContent === value) return;
+  const card = face.closest('.flip-card');
+  face.textContent = value;
+  if (card && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    card.classList.remove('flipping');
+    void card.offsetWidth; /* restart animation */
+    card.classList.add('flipping');
+  }
+}
+setInterval(tickCountdown, 1000);
+tickCountdown();
+
+/* ================= RSVP FORM -> GOOGLE SHEET ================= */
+// Paste your own Google Apps Script Web App URL (the /exec link) below —
+// see google-apps-script.gs for the setup steps. Until it is set, no data is sent.
+const RSVP_SHEET_ENDPOINT = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+
+document.getElementById('rsvp-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  const form = this;
+  const submitBtn = form.querySelector('.rsvp-submit');
+  const name = document.getElementById('rsvp-name').value.trim();
+  const phone = document.getElementById('rsvp-phone').value.trim();
+  const attend = document.getElementById('rsvp-attend').value;
+  const guests = document.getElementById('rsvp-guests').value;
+  const note = document.getElementById('rsvp-note').value.trim();
+  const msgBox = document.getElementById('rsvp-msg');
+
+  const showThankYou = () => {
+    msgBox.style.display = 'block';
+    msgBox.innerHTML = `Thank you, ${name || 'friend'} — your reply has been noted.`;
+    form.reset();
+    if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = 'Send Blessings'; }
+  };
+
+  if (!RSVP_SHEET_ENDPOINT || RSVP_SHEET_ENDPOINT.indexOf('PASTE_YOUR') === 0) {
+    // Endpoint not configured yet — still show confirmation so the guest isn't blocked.
+    showThankYou();
+    return;
+  }
+
+  if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Sending...'; }
+
+  fetch(RSVP_SHEET_ENDPOINT, {
+    method: 'POST',
+    mode: 'no-cors', // Apps Script web apps don't return CORS headers to fetch()
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify({
+      timestamp: new Date().toISOString(),
+      name: name,
+      phone: phone,
+      attending: attend,
+      guests: guests,
+      message: note
+    })
+  })
+  .then(() => showThankYou())
+  .catch(() => showThankYou()); // no-cors gives an opaque response either way, so always confirm
+});
+
+/* ================= BACK TO TOP BUTTON ================= */
+const backToTopBtn = document.getElementById('back-to-top');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 500) {
+    backToTopBtn.classList.add('show');
+  } else {
+    backToTopBtn.classList.remove('show');
+  }
+}, { passive: true });
+backToTopBtn.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ================= CELEBRATION VIDEO AUTO-PLAY ON SCROLL ================= */
+(function(){
+  const celebCards = document.querySelectorAll('.celeb-card');
+  const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      const video = entry.target.querySelector('video');
+      if (video) {
+        if (entry.isIntersecting) {
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      }
+    });
+  }, { threshold: 0.5 });
+  
+  celebCards.forEach(card => videoObserver.observe(card));
+  
+  // Click on media (not buttons) to toggle play/pause
+  celebCards.forEach(card => {
+    const mediaEl = card.querySelector('.celeb-media');
+    const video = card.querySelector('video');
+    if (mediaEl && video) {
+      mediaEl.addEventListener('click', (e) => {
+        // Don't interfere with expand button clicks
+        if (e.target.closest('.celeb-expand-btn') || e.target.closest('.celeb-sound-btn')) {
+          return;
+        }
+        if (video.paused) {
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      });
+    }
+  });
+})();
+
+/* ================= PARTICLES CANVAS (petals + golden dust) ================= */
+(function(){
+  const canvas = document.getElementById('particles');
+  const ctx = canvas.getContext('2d');
+  let w, h;
+  function resize(){ w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; }
+  resize();
+  window.addEventListener('resize', resize);
+
+  const COUNT = window.innerWidth < 700 ? 22 : 40;
+  const particles = Array.from({length: COUNT}, () => spawn());
+  function spawn(){
+    const petal = Math.random() > 0.55;
+    return {
+      x: Math.random() * w,
+      y: Math.random() * h - h,
+      r: petal ? (4 + Math.random()*5) : (1 + Math.random()*2),
+      speedY: 0.25 + Math.random()*0.55,
+      speedX: (Math.random()-0.5) * 0.6,
+      sway: Math.random()*Math.PI*2,
+      swaySpeed: 0.01 + Math.random()*0.02,
+      opacity: 0.25 + Math.random()*0.45,
+      petal
+    };
+  }
+  function draw(){
+    ctx.clearRect(0,0,w,h);
+    particles.forEach(p => {
+      p.sway += p.swaySpeed;
+      p.x += p.speedX + Math.sin(p.sway)*0.4;
+      p.y += p.speedY;
+      if (p.y > h + 20){ p.y = -20; p.x = Math.random()*w; }
+      if (p.x > w + 20) p.x = -20;
+      if (p.x < -20) p.x = w + 20;
+      ctx.beginPath();
+      if (p.petal){
+        ctx.fillStyle = `rgba(201,113,63,${p.opacity})`;
+        ctx.ellipse(p.x, p.y, p.r, p.r*0.6, p.sway, 0, Math.PI*2);
+      } else {
+        ctx.fillStyle = `rgba(217,184,119,${p.opacity})`;
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+      }
+      ctx.fill();
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+</script>
+</body></html>
