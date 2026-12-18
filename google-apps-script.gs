@@ -1,76 +1,121 @@
 /**
- * RSVP -> Google Sheet connector for the Harikrishnan & Athira wedding site.
+ * RSVP -> Google Sheet for the Harikrishnan & Athira wedding website.
  *
- * SETUP (do this while signed in to the Google account that should receive the RSVPs):
- * 1. Go to https://sheets.google.com and create a new spreadsheet.
- *    Rename it "Harikrishnan & Athira RSVPs" (or anything you like).
- * 2. In the sheet, add this header row in row 1:
- *    Timestamp | Name | Phone | Attending | Guests | Message
- * 3. Open Extensions -> Apps Script. Delete any starter code and paste
- *    in everything below this comment block. Save the project
- *    (e.g. name it "RSVP Handler").
- * 4. Click Deploy -> New deployment -> gear icon -> Web app.
- *    - Description: RSVP handler
- *    - Execute as: Me
- *    - Who has access: Anyone
- *    Click Deploy, then Authorize access when prompted (choose the same
- *    Google account, click Advanced -> Go to project (unsafe) if warned,
- *    since this is your own script).
- * 5. Copy the Web app URL it gives you (ends in /exec).
- * 6. In index.html, find the line:
- *       const RSVP_SHEET_ENDPOINT = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
- *    and paste your URL between the quotes.
- * 7. Every RSVP submitted on the site will now appear as a new row in
- *    this sheet automatically, in real time, AND an email notification
- *    will be sent to NOTIFY_EMAIL below for each RSVP.
- *    (Sent from your own Gmail account via MailApp, no extra setup needed.)
+ * You do NOT need to create the sheet yourself. This script creates a Google Sheet
+ * called "Harikrishnan & Athira - Wedding RSVPs" in your Google Drive the first time
+ * it runs, adds the column headings, and then adds one row per RSVP.
  *
- * If you ever edit this script after the site is already live, choose
- * Deploy -> Manage deployments -> edit (pencil) -> New version -> Deploy,
- * so the existing /exec URL keeps working with your changes.
+ * SETUP (about 3 minutes, signed in to the Google account that should own the sheet)
+ * 1. Open https://script.google.com  ->  New project.
+ * 2. Delete the starter code, paste this whole file, and click Save.
+ * 3. Change NOTIFY_EMAIL below to your email (or leave it as is for no emails).
+ * 4. In the function dropdown at the top choose  setup  and click Run.
+ *    Approve the permissions (Advanced -> Go to project (unsafe) is normal for your
+ *    own script). When it finishes, View -> Logs shows the link to your new sheet.
+ * 5. Deploy -> New deployment -> gear icon -> Web app.
+ *      Execute as:      Me
+ *      Who has access:  Anyone
+ *    Click Deploy and copy the Web app URL (it ends in /exec).
+ * 6. In index.html find   const RSVP_SHEET_ENDPOINT = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+ *    and paste your /exec URL between the quotes. Re-upload the site to Vercel.
+ * 7. Test: submit the RSVP form on the live site; a new row appears in the sheet.
+ *
+ * If you edit this script later: Deploy -> Manage deployments -> pencil icon ->
+ * Version: New version -> Deploy (the /exec URL stays the same).
  */
 
-// Where the "new RSVP" notification email is sent.
-var NOTIFY_EMAIL = 'YOUR_EMAIL_HERE@example.com';  // <-- change this
+// Email that gets a note for every RSVP. Leave as is to turn emails off.
+var NOTIFY_EMAIL = 'YOUR_EMAIL_HERE@example.com';
 
-function doPost(e) {
-  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
-  var data = JSON.parse(e.postData.contents);
+var SHEET_TITLE = 'Harikrishnan & Athira - Wedding RSVPs';
+var HEADERS = ['Timestamp (IST)', 'Name', 'Phone / WhatsApp', 'Attending', 'Guests', 'Message'];
 
-  sheet.appendRow([
-    data.timestamp || new Date().toISOString(),
-    data.name || '',
-    data.phone || '',
-    data.attending || '',
-    data.guests || '',
-    data.message || ''
-  ]);
-
-  sendNotificationEmail(data);
-
-  return ContentService
-    .createTextOutput(JSON.stringify({ result: 'success' }))
-    .setMimeType(ContentService.MimeType.JSON);
+/** Run this once from the editor (step 4). */
+function setup() {
+  var sheet = getSheet_();
+  Logger.log('Your RSVP sheet: ' + sheet.getParent().getUrl());
 }
 
-function sendNotificationEmail(data) {
-  var subject = 'New RSVP: ' + (data.name || 'Someone') + ' — ' + (data.attending || '');
-  var body =
+function doPost(e) {
+  var lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    var data = JSON.parse(e.postData.contents);
+    var sheet = getSheet_();
+    var when = Utilities.formatDate(new Date(), 'Asia/Kolkata', 'dd MMM yyyy, hh:mm a');
+    var row = sheet.getLastRow() + 1;
+
+    // Write as text so phone numbers like +91 80751 51282 are never turned into formulas/numbers.
+    sheet.getRange(row, 1, 1, HEADERS.length).setNumberFormat('@').setValues([[
+      when,
+      clean_(data.name),
+      clean_(data.phone),
+      clean_(data.attending),
+      clean_(data.guests),
+      clean_(data.message)
+    ]]);
+
+    try { notify_(data, when); } catch (mailErr) { /* the RSVP is already saved; ignore email problems */ }
+
+    return json_({ result: 'success' });
+  } catch (err) {
+    return json_({ result: 'error', message: String(err) });
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+// Open the /exec URL in a browser to check the endpoint is live.
+function doGet() {
+  return ContentService.createTextOutput('RSVP endpoint is live.').setMimeType(ContentService.MimeType.TEXT);
+}
+
+/* ---------------- helpers ---------------- */
+
+function getSheet_() {
+  var props = PropertiesService.getScriptProperties();
+  var id = props.getProperty('SHEET_ID');
+  var ss;
+  if (id) {
+    try { ss = SpreadsheetApp.openById(id); } catch (e) { ss = null; }
+  }
+  if (!ss) {
+    ss = SpreadsheetApp.create(SHEET_TITLE);
+    props.setProperty('SHEET_ID', ss.getId());
+  }
+  var sheet = ss.getSheets()[0];
+  if (sheet.getLastRow() === 0) {
+    sheet.getRange(1, 1, 1, HEADERS.length).setValues([HEADERS])
+      .setFontWeight('bold').setBackground('#f3e6c4');
+    sheet.setFrozenRows(1);
+    sheet.setColumnWidths(1, HEADERS.length, 170);
+    sheet.setColumnWidth(6, 360);
+  }
+  return sheet;
+}
+
+// Trim, cap the length, and neutralise anything that could be read as a spreadsheet formula.
+function clean_(v) {
+  var t = String(v == null ? '' : v).trim().slice(0, 1000);
+  return /^[=+\-@]/.test(t) && !/^\+\d/.test(t) ? "'" + t : t;
+}
+
+function notify_(data, when) {
+  if (!NOTIFY_EMAIL || NOTIFY_EMAIL.indexOf('YOUR_EMAIL_HERE') === 0) return;
+  MailApp.sendEmail(
+    NOTIFY_EMAIL,
+    'New RSVP: ' + (data.name || 'Someone') + ' - ' + (data.attending || ''),
     'A new RSVP came in for Harikrishnan & Athira\'s wedding.\n\n' +
     'Name: ' + (data.name || '-') + '\n' +
     'Phone: ' + (data.phone || '-') + '\n' +
     'Attending: ' + (data.attending || '-') + '\n' +
     'Guests: ' + (data.guests || '-') + '\n' +
     'Message: ' + (data.message || '-') + '\n' +
-    'Submitted: ' + (data.timestamp || new Date().toISOString()) + '\n\n' +
-    'View the full guest list in the Google Sheet.';
-
-  MailApp.sendEmail(NOTIFY_EMAIL, subject, body);
+    'Received: ' + when + '\n\n' +
+    'Full list: ' + getSheet_().getParent().getUrl()
+  );
 }
 
-// Optional: lets you open the /exec URL in a browser to sanity-check it's live.
-function doGet(e) {
-  return ContentService
-    .createTextOutput('RSVP endpoint is live.')
-    .setMimeType(ContentService.MimeType.TEXT);
+function json_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }

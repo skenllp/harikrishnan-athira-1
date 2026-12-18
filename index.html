@@ -473,6 +473,36 @@ body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:f
   .celeb-full.text-dim .celeb-full-content{opacity:1;}
 }
 
+.celeb-edge{height:14vh;width:100%;position:relative;z-index:2;}
+.celeb-edge-in{background:linear-gradient(180deg,#241a12 0%,#fff 100%);margin-bottom:-1px;}
+.celeb-edge-out{background:linear-gradient(180deg,#fff 0%,#241a12 100%);margin-top:-1px;}
+/* ---------- chapter videos: iPhone-style phone on a white page (phone, tablet, desktop) ---------- */
+.celeb-full{
+  --frame-w:min(84vw,calc(76vh*9/16));
+  --bz:calc(var(--frame-w)*.034);      /* bezel thickness */
+  --sr:calc(var(--frame-w)*.115);      /* screen corner radius */
+  --py:46%;                            /* vertical centre of the phone */
+  --body-h:calc(var(--frame-w)*16/9 + var(--bz)*2);
+  background:#fff;
+}
+@supports (height:1svh){.celeb-full{--frame-w:min(84vw,calc(76svh*9/16));}}
+@media (min-width:900px) and (min-aspect-ratio:11/10){.celeb-full{--frame-w:calc(80vh*9/16);}}
+.celeb-full .celeb-overlay{background:none !important;pointer-events:none;}
+.celeb-full .celeb-poster-bg{background-image:none !important;background:#fff;overflow:hidden;}
+.celeb-full .celeb-poster-bg::before{content:none;}
+.celeb-full .celeb-poster-bg::after{content:'';position:absolute;top:var(--py);left:50%;width:var(--frame-w);aspect-ratio:9/16;transform:translate(-50%,-50%);background-image:var(--poster);background-size:cover;background-position:center;border-radius:var(--sr);}
+.celeb-full .celeb-video-bg{inset:auto;top:var(--py);left:50%;width:var(--frame-w);height:auto;aspect-ratio:9/16;transform:translate(-50%,-50%);border-radius:var(--sr);}
+/* phone body */
+.celeb-full .celeb-overlay::before{content:'';position:absolute;top:var(--py);left:50%;box-sizing:border-box;width:calc(var(--frame-w) + var(--bz)*2);height:var(--body-h);transform:translate(-50%,-50%);border:var(--bz) solid #3b2330;border-radius:calc(var(--sr) + var(--bz));box-shadow:0 0 0 1.5px #5d3b4e,inset 0 0 0 1.5px #0d0709,0 30px 60px rgba(70,35,55,.28),0 8px 18px rgba(70,35,55,.18);}
+/* side buttons: left = action + volume, right = power */
+.celeb-full::before,.celeb-full::after{content:'';position:absolute;z-index:1;pointer-events:none;top:calc(var(--py) - var(--body-h)/2);height:var(--body-h);width:4px;}
+.celeb-full::before{left:calc(50% - var(--frame-w)/2 - var(--bz) - 4px);border-radius:3px 0 0 3px;background:linear-gradient(to bottom,transparent 0 16%,#4a2d3d 16% 21%,transparent 21% 27%,#4a2d3d 27% 38%,transparent 38% 41%,#4a2d3d 41% 52%,transparent 52%);}
+.celeb-full::after{right:calc(50% - var(--frame-w)/2 - var(--bz) - 4px);border-radius:0 3px 3px 0;background:linear-gradient(to bottom,transparent 0 31%,#4a2d3d 31% 47%,transparent 47%);}
+/* controls readable on white */
+.celeb-full .celeb-scroll-next{color:#8a6a2f;}
+.celeb-progress-nav.show .cpn-count{color:var(--bronze);}
+.celeb-progress-nav.show .celeb-progress-dot{border-color:rgba(122,82,48,.6);}
+
 /* ---------- flip countdown ---------- */
 .flip-countdown{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem;}
 .flip-unit{display:flex;flex-direction:column;align-items:center;gap:.6rem;}
@@ -523,6 +553,7 @@ body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:f
 .stay-chip b{display:block;font-family:var(--display);font-size:.8rem;letter-spacing:.05em;margin-bottom:.25rem;}
 .venue-actions{display:flex;gap:1rem;flex-wrap:wrap;padding:1.8rem 2.2rem 2.2rem;}
 @media(max-width:760px){.venue-body{grid-template-columns:1fr;}.venue-col:first-child{border-right:none;border-bottom:1px solid var(--glass-brd);}}
+@media(max-width:600px){.events-venue-grid{grid-template-columns:1fr !important;}}
 .events-venue-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:2.5rem;text-align:left;}
 .event-venue-card{border:1px solid var(--glass-brd);border-radius:10px;padding:1.6rem 1.5rem;background:rgba(20,14,8,.4);backdrop-filter:blur(6px);}
 .event-venue-card .ev-eyebrow{display:block;font-family:var(--display);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;}
@@ -687,18 +718,18 @@ body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:f
 <!-- BLESSING -->
 <section class="section" id="blessing">
   <div class="bg-layer parallax-bg" style="background-image:url(assets/images/06_Temple_Sunrise_Landscape.jpg);"></div>
-  <div class="bg-fade light"></div>
+  <div class="bg-fade dark"></div>
   <img class="bell-deco left bell-sm" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" style="filter:sepia(.3) drop-shadow(0 4px 8px rgba(0,0,0,.25));">
   <img class="bell-deco right bell-sm" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" style="filter:sepia(.3) drop-shadow(0 4px 8px rgba(0,0,0,.25));">
   <div class="content" style="max-width:680px;">
-    <svg class="lotus-glow-icon reveal" viewBox="0 0 64 64" fill="none" stroke="#a97e2f" stroke-width="1.2">
+    <svg class="lotus-glow-icon reveal" viewBox="0 0 64 64" fill="none" stroke="#d9b877" stroke-width="1.2">
       <path d="M32 54C32 54 14 46 14 30C14 22 20 16 26 16C29 16 32 18 32 22C32 18 35 16 38 16C44 16 50 22 50 30C50 46 32 54 32 54Z"/>
     </svg>
-    <span class="om reveal" style="color:var(--bronze);">ॐ</span>
-    <span class="eyebrow reveal reveal-delay-1" style="color:var(--bronze);">By The Grace Of The Divine</span>
-    <h2 class="display-lg reveal reveal-delay-2" style="color:var(--ink);">With hearts full of love<br>and gratitude</h2>
-    <p class="reveal reveal-delay-3" style="color:var(--brown);margin-top:1.4rem;">With the blessings of the Almighty and our elders, we cordially invite you and your family to grace the auspicious occasion of the marriage of our beloved son.</p>
-    <p class="reveal reveal-delay-4" style="color:var(--brown);margin-top:1rem;">Your presence will make this journey more meaningful. Your blessings will make it complete.</p>
+    <span class="om reveal" style="color:var(--gold);">ॐ</span>
+    <span class="eyebrow reveal reveal-delay-1" style="color:var(--gold);">By The Grace Of The Divine</span>
+    <h2 class="display-lg reveal reveal-delay-2" style="color:var(--ivory);">With hearts full of love<br>and gratitude</h2>
+    <p class="reveal reveal-delay-3" style="color:var(--champagne);margin-top:1.4rem;">With the blessings of the Almighty and our elders, we cordially invite you and your family to grace the auspicious occasion of the marriage of our beloved son.</p>
+    <p class="reveal reveal-delay-4" style="color:var(--champagne);margin-top:1rem;">Your presence will make this journey more meaningful. Your blessings will make it complete.</p>
   </div>
 </section>
 
@@ -789,9 +820,11 @@ body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:f
   </div>
 </section>
 
+<div class="celeb-edge celeb-edge-in" aria-hidden="true"></div>
+
 <!-- HALDI -->
 <section class="celeb-full theme-haldi" id="celeb-haldi" data-celeb-full data-theme="haldi" data-chapter="1">
-  <div class="celeb-poster-bg" style="background-image:url(assets/images/celeb-haldi-poster.jpg);"></div>
+  <div class="celeb-poster-bg" style="--poster:url(assets/images/celeb-haldi-poster.jpg);background-image:var(--poster);"></div>
   <video class="celeb-video-bg" data-src="assets/video/haldi.mp4" muted loop playsinline preload="none"></video>
   <div class="celeb-overlay"></div>
   <span class="celeb-full-ornament" style="color:#f1c869;">ॐ</span>
@@ -819,7 +852,7 @@ body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:f
 
 <!-- MEHENDI -->
 <section class="celeb-full theme-mehendi" id="celeb-mehendi" data-celeb-full data-theme="mehendi" data-chapter="2">
-  <div class="celeb-poster-bg" style="background-image:url(assets/images/celeb-mehendi-poster.jpg);"></div>
+  <div class="celeb-poster-bg" style="--poster:url(assets/images/celeb-mehendi-poster.jpg);background-image:var(--poster);"></div>
   <video class="celeb-video-bg" data-src="assets/video/mehendi.mp4" muted loop playsinline preload="none"></video>
   <div class="celeb-overlay"></div>
   <span class="celeb-full-ornament" style="color:#8fdca8;">ॐ</span>
@@ -847,7 +880,7 @@ body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:f
 
 <!-- WEDDING -->
 <section class="celeb-full theme-wedding" id="celeb-wedding" data-celeb-full data-theme="wedding" data-chapter="3">
-  <div class="celeb-poster-bg" style="background-image:url(assets/images/celeb-wedding-poster.jpg);"></div>
+  <div class="celeb-poster-bg" style="--poster:url(assets/images/celeb-wedding-poster.jpg);background-image:var(--poster);"></div>
   <video class="celeb-video-bg" data-src="assets/video/wedding.mp4" muted loop playsinline preload="none"></video>
   <div class="celeb-overlay"></div>
   <span class="celeb-full-ornament">ॐ</span>
@@ -877,7 +910,7 @@ body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:f
 
 <!-- RECEPTION -->
 <section class="celeb-full theme-reception" id="celeb-reception" data-celeb-full data-theme="reception" data-chapter="4">
-  <div class="celeb-poster-bg" style="background-image:url(assets/images/celeb-reception-poster.jpg);"></div>
+  <div class="celeb-poster-bg" style="--poster:url(assets/images/celeb-reception-poster.jpg);background-image:var(--poster);"></div>
   <video class="celeb-video-bg" data-src="assets/video/reception.mp4" muted loop playsinline preload="none"></video>
   <div class="celeb-overlay"></div>
   <span class="celeb-full-ornament">ॐ</span>
@@ -912,9 +945,7 @@ body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:f
   <button class="celeb-progress-dot" type="button" data-target="celeb-reception" aria-label="Go to Reception"></button>
 </nav>
 
-<div class="section-transition">
-  <svg viewBox="0 0 1000 100" preserveAspectRatio="none"><defs><linearGradient id="celebFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#241a12"/><stop offset="100%" stop-color="#241a12" stop-opacity="0"/></linearGradient></defs><rect width="1000" height="100" fill="url(#celebFade)"/></svg>
-</div>
+<div class="celeb-edge celeb-edge-out" aria-hidden="true"></div>
 
 <!-- SACRED DATE REVEAL -->
 <section class="section" id="sacred-date">
@@ -994,121 +1025,54 @@ body.celeb-manual-mode .celeb-full:not(.video-playing) .celeb-tap-play{display:f
 <!-- VENUE -->
 <section class="section" id="venue">
   <div class="bg-layer parallax-bg" style="background-image:url(assets/images/02_Hero_Landscape.jpg);"></div>
-  <div class="bg-fade light"></div>
-  <div class="content" style="max-width:920px;color:var(--ink);">
-    <span class="eyebrow reveal" style="color:var(--bronze);">Join Us In The Abode Of Blessings</span>
-    <h2 class="display-lg reveal reveal-delay-1" style="color:var(--ink);">Travel &amp; Venue</h2>
-    <p class="reveal reveal-delay-2" style="color:var(--brown);margin-top:.8rem;">From wherever you travel, may this journey lead you to love, divinity and celebration.</p>
+  <div class="bg-fade dark"></div>
+  <div class="content" style="max-width:920px;color:var(--ivory);">
+    <span class="eyebrow reveal" style="color:var(--gold);">Join Us In The Abode Of Blessings</span>
+    <h2 class="display-lg reveal reveal-delay-1" style="color:var(--ivory);">Travel &amp; Venue</h2>
+    <p class="reveal reveal-delay-2" style="color:var(--champagne);margin-top:.8rem;">From wherever you travel, may this journey lead you to love, divinity and celebration.</p>
 
-    <div class="events-venue-grid reveal reveal-delay-3">
+    <div class="events-venue-grid reveal reveal-delay-3" style="grid-template-columns:repeat(2,1fr);">
       <div class="event-venue-card">
         <span class="ev-eyebrow">Chapter One · Haldi</span>
         <h4>Mandapathil Heritage Home</h4>
-        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Tue, 26 Jan 2027</div>
-        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Pala</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Tuesday, 26 January 2027</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Pala, Kerala</div>
         <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Mandapathil+Heritage+Home+Pala+Kerala" target="_blank" rel="noopener">Open In Maps</a>
       </div>
       <div class="event-venue-card">
         <span class="ev-eyebrow">Chapter Two · Mehendi</span>
         <h4>Melankottu Devi Temple</h4>
-        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Wed, 27 Jan 2027</div>
-        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Pala Edayattu</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Wednesday, 27 January 2027</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Pala Edayattu, Kerala</div>
         <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Melankottu+Devi+Temple+Pala+Edayattu+Kerala" target="_blank" rel="noopener">Open In Maps</a>
       </div>
       <div class="event-venue-card">
         <span class="ev-eyebrow">Chapter Three · Wedding</span>
         <h4>Sunstar Convention Center</h4>
-        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Fri, 29 Jan 2027 · Muhurtham 12:14 – 12:38 PM</div>
-        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Pala</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Friday, 29 January 2027 · 1202 Makaram 15</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Muhurtham 12:14 PM – 12:38 PM</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 17H4a2 2 0 01-2-2V7a2 2 0 012-2h1M22 12H12M17 7l5 5-5 5"/></svg>Departure from Residence: 7:00 AM</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Pala, Kerala</div>
         <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Sunstar+Convention+Center+Pala+Kerala" target="_blank" rel="noopener">Open In Maps</a>
       </div>
       <div class="event-venue-card">
         <span class="ev-eyebrow">Chapter Four · Reception</span>
         <h4>Manoj Auditorium</h4>
-        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Sun, 31 Jan 2027</div>
-        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Navaikulam</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Sunday, 31 January 2027</div>
+        <div class="ev-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>Navaikulam, Kerala</div>
         <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Manoj+Auditorium+Navaikulam+Kerala" target="_blank" rel="noopener">Open In Maps</a>
       </div>
     </div>
-
-    <div class="venue-card reveal reveal-delay-4" style="color:var(--ivory);margin-top:3rem;">
-      <div class="venue-head">
-        <span class="fam-eyebrow">Haldi Venue · Details</span>
-        <h3 style="margin-top:.4rem;">Mandapathil Heritage Home</h3>
-        <p style="margin-top:.4rem;color:rgba(245,239,226,.75);font-size:.95rem;">Pala, Kerala</p>
-      </div>
-      <div class="venue-body" style="grid-template-columns:1fr;">
-        <div class="venue-col" style="border-right:none;">
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><div><b>Date</b><span>Tuesday, 26 January 2027</span></div></div>
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg><div><b>Venue</b><span>Mandapathil Heritage Home, Pala</span></div></div>
-        </div>
-      </div>
-      <div class="venue-actions">
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mandapathil+Heritage+Home+Pala+Kerala" target="_blank" rel="noopener">Open In Maps</a>
-        <a class="btn" href="tel:+918075151282">Call Us</a>
-        <a class="btn" href="https://wa.me/918075151282" target="_blank" rel="noopener">WhatsApp</a>
-      </div>
-    </div>
-
     <div class="venue-card reveal reveal-delay-4" style="color:var(--ivory);margin-top:2.5rem;">
       <div class="venue-head">
-        <span class="fam-eyebrow">Mehendi Venue · Details</span>
-        <h3 style="margin-top:.4rem;">Melankottu Devi Temple</h3>
-        <p style="margin-top:.4rem;color:rgba(245,239,226,.75);font-size:.95rem;">Pala Edayattu, Kerala</p>
-      </div>
-      <div class="venue-body" style="grid-template-columns:1fr;">
-        <div class="venue-col" style="border-right:none;">
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><div><b>Date</b><span>Wednesday, 27 January 2027</span></div></div>
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg><div><b>Venue</b><span>Melankottu Devi Temple, Pala Edayattu</span></div></div>
-        </div>
-      </div>
-      <div class="venue-actions">
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Melankottu+Devi+Temple+Pala+Edayattu+Kerala" target="_blank" rel="noopener">Open In Maps</a>
-        <a class="btn" href="tel:+918075151282">Call Us</a>
-        <a class="btn" href="https://wa.me/918075151282" target="_blank" rel="noopener">WhatsApp</a>
-      </div>
-    </div>
-
-    <div class="venue-card reveal reveal-delay-4" style="color:var(--ivory);margin-top:2.5rem;">
-      <div class="venue-head">
-        <span class="fam-eyebrow">Wedding Venue · Details</span>
-        <h3 style="margin-top:.4rem;">Sunstar Convention Center</h3>
-        <p style="margin-top:.4rem;color:rgba(245,239,226,.75);font-size:.95rem;">Pala, Kerala</p>
-      </div>
-      <div class="venue-body" style="grid-template-columns:1fr;">
-        <div class="venue-col" style="border-right:none;">
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><div><b>Date</b><span>Friday, 29 January 2027 · 1202 Makaram 15</span></div></div>
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><div><b>Muhurtham</b><span>12:14 PM – 12:38 PM</span></div></div>
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 17H4a2 2 0 01-2-2V7a2 2 0 012-2h1M22 12H12M17 7l5 5-5 5"/></svg><div><b>Departure From Residence</b><span>7:00 AM</span></div></div>
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg><div><b>Venue</b><span>Sunstar Convention Center, Pala</span></div></div>
-        </div>
-      </div>
-      <div class="venue-actions">
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sunstar+Convention+Center+Pala+Kerala" target="_blank" rel="noopener">Open In Maps</a>
-        <a class="btn" href="tel:+918075151282">Call Us</a>
-        <a class="btn" href="https://wa.me/918075151282" target="_blank" rel="noopener">WhatsApp</a>
-      </div>
-    </div>
-
-    <div class="venue-card reveal reveal-delay-4" style="color:var(--ivory);margin-top:2.5rem;">
-      <div class="venue-head">
-        <span class="fam-eyebrow">Reception Venue · Details</span>
-        <h3 style="margin-top:.4rem;">Manoj Auditorium</h3>
-        <p style="margin-top:.4rem;color:rgba(245,239,226,.75);font-size:.95rem;">Navaikulam, Kerala</p>
+        <span class="fam-eyebrow">Plan Your Journey</span>
+        <h3 style="margin-top:.4rem;">Travel Tips</h3>
       </div>
       <div class="venue-body">
-        <div class="venue-col reveal reveal-delay-4">
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><div><b>Date</b><span>Sunday, 31 January 2027</span></div></div>
-          <div class="reach-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg><div><b>Venue</b><span>Manoj Auditorium, Navaikulam</span></div></div>
-        </div>
-        <div class="venue-col reveal reveal-delay-5">
-          <b style="font-family:var(--display);font-size:.85rem;letter-spacing:.1em;">Travel Tips</b>
-          <p style="margin-top:.8rem;font-size:.95rem;">Plan your travel a day in advance for a relaxed celebration. Road trips are always better together — share the joy from the very beginning.</p>
-          <p style="margin-top:.8rem;font-size:.95rem;">Take a moment at a temple along your way and begin this journey with gratitude and blessings. Your presence will make our celebration complete.</p>
-        </div>
+        <div class="venue-col"><p style="font-size:.95rem;">Plan your travel a day in advance for a relaxed celebration. Road trips are always better together — share the joy from the very beginning.</p></div>
+        <div class="venue-col"><p style="font-size:.95rem;">Take a moment at a temple along your way and begin this journey with gratitude and blessings. Your presence will make our celebration complete.</p></div>
       </div>
       <div class="venue-actions">
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Manoj+Auditorium+Navaikulam+Kerala" target="_blank" rel="noopener">Open In Maps</a>
         <a class="btn" href="tel:+918075151282">Call Us</a>
         <a class="btn" href="https://wa.me/918075151282" target="_blank" rel="noopener">WhatsApp</a>
       </div>
@@ -1673,7 +1637,7 @@ tickCountdown();
 /* ================= RSVP FORM -> GOOGLE SHEET ================= */
 // Paste your own Google Apps Script Web App URL (the /exec link) below —
 // see google-apps-script.gs for the setup steps. Until it is set, no data is sent.
-const RSVP_SHEET_ENDPOINT = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const RSVP_SHEET_ENDPOINT = "https://script.google.com/macros/s/AKfycbz3BO2JqXn9059_LDKIeD8mswQ8hX2E8xo36Nw_TtKAKXSSHmo3vy-0oChygHzoid4/exec";
 
 document.getElementById('rsvp-form').addEventListener('submit', function(e){
   e.preventDefault();

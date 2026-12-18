@@ -5,7 +5,7 @@ Wedding: Friday, 29 January 2027 (Muhurtham 12:14 PM – 12:38 PM), Sunstar Conv
 FOLDER
   index.html                         the whole website (HTML + CSS + JS)
   assets/images/                     backgrounds, chapter posters, lotus, link-preview image
-  assets/video/                      PUT THE 5 VIDEOS HERE (see assets/video/README.txt)
+  assets/video/                      the 5 videos (lotus-reveal, haldi, mehendi, wedding, reception)
   vidssave.com Mahadev theme music LOW.mp4   background music (unchanged)
   google-apps-script.gs              optional RSVP -> Google Sheet connector
 
@@ -13,7 +13,7 @@ DEPLOY ON VERCEL (no build step)
   Import the folder (or drag-and-drop it) as a project, Framework Preset "Other".
 
 BEFORE SHARING THE LINK
-  1. Add the videos to assets/video/ (lotus-reveal, haldi, mehendi, wedding, reception .mp4).
+  1. Videos are already in assets/video/ (replace a file with the same name to change it).
   2. Link-preview domain: index.html uses https://harikrishnan-athira-1.vercel.app/ in the
      canonical / og:url / og:image / twitter tags. If your Vercel address is different,
      search index.html for "harikrishnan-athira-1.vercel.app" and replace it (7 places).
